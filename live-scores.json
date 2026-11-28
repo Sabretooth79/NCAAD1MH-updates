@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T23:05:16Z",
+ "updated": "2026-11-28T23:12:50Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -136,7 +136,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "10:14"
+    "displayClock": "3:57"
    },
    "competitions": [
     {
@@ -160,57 +160,14 @@
         "displayName": "Long Island Sharks",
         "abbreviation": "LIU"
        },
-       "score": "2"
+       "score": "3"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
-  },
-  {
-   "id": "uscho-392",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T21:00:00Z",
-   "status": {
-    "type": {
-     "state": "in"
-    },
-    "period": 3,
-    "displayClock": "3:12"
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Tate Rink"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "349",
-        "displayName": "Army Black Knights",
-        "abbreviation": "ARMY"
-       },
-       "score": "4"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2528",
-        "displayName": "Rensselaer Engineers",
-        "abbreviation": "RPI"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/rensselaer-vs-army/",
-   "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-397",
@@ -222,7 +179,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "4:27"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -253,7 +210,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/brown-vs-new-hampshire/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-944",
@@ -265,7 +222,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "4:49"
+    "displayClock": "0:47"
    },
    "competitions": [
     {
@@ -296,7 +253,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-lawrence-vs-rit/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-398",
@@ -308,7 +265,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "12:14"
+    "displayClock": "7:46"
    },
    "competitions": [
     {
@@ -339,7 +296,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-388",
@@ -351,7 +308,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "10:46"
+    "displayClock": "7:11"
    },
    "competitions": [
     {
@@ -382,7 +339,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:05:16Z"
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-399",
@@ -391,9 +348,10 @@
    "date": "2026-11-28T23:00:00Z",
    "status": {
     "type": {
-     "state": "pre"
+     "state": "in"
     },
-    "period": 0
+    "period": 1,
+    "displayClock": "14:11"
    },
    "competitions": [
     {
@@ -408,7 +366,7 @@
         "displayName": "Boston University Terriers",
         "abbreviation": "BU"
        },
-       "score": null
+       "score": "0"
       },
       {
        "homeAway": "away",
@@ -417,12 +375,14 @@
         "displayName": "Denver Pioneers",
         "abbreviation": "DEN"
        },
-       "score": null
+       "score": "0"
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/",
+   "clockSrc": "espn",
+   "clockAt": "2026-11-28T23:12:50Z"
   },
   {
    "id": "uscho-390",
@@ -503,6 +463,47 @@
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/canisius-vs-wisconsin/"
+  },
+  {
+   "id": "uscho-392",
+   "league": "Mens College Hockey",
+   "sport": "ice_hockey",
+   "date": "2026-11-29T00:00:00Z",
+   "status": {
+    "type": {
+     "state": "post"
+    },
+    "displayClock": "0:00",
+    "period": 3
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Tate Rink"
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "349",
+        "displayName": "Army Black Knights",
+        "abbreviation": "ARMY"
+       },
+       "score": "6"
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "2528",
+        "displayName": "Rensselaer Engineers",
+        "abbreviation": "RPI"
+       },
+       "score": "2"
+      }
+     ]
+    }
+   ],
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/rensselaer-vs-army/"
   },
   {
    "id": "uscho-396",
