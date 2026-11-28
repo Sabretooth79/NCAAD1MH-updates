@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T21:30:55Z",
+ "updated": "2026-11-28T22:26:13Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -135,8 +135,8 @@
     "type": {
      "state": "in"
     },
-    "period": 1,
-    "displayClock": "4:43"
+    "period": 2,
+    "displayClock": "4:45"
    },
    "competitions": [
     {
@@ -151,7 +151,7 @@
         "displayName": "Bentley Falcons",
         "abbreviation": "BENT"
        },
-       "score": "1"
+       "score": "2"
       },
       {
        "homeAway": "away",
@@ -160,14 +160,14 @@
         "displayName": "Long Island Sharks",
         "abbreviation": "LIU"
        },
-       "score": "1"
+       "score": "2"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T21:30:55Z"
+   "clockAt": "2026-11-28T22:26:13Z"
   },
   {
    "id": "uscho-392",
@@ -178,8 +178,8 @@
     "type": {
      "state": "in"
     },
-    "period": 1,
-    "displayClock": "3:47"
+    "period": 2,
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -194,7 +194,7 @@
         "displayName": "Army Black Knights",
         "abbreviation": "ARMY"
        },
-       "score": "1"
+       "score": "3"
       },
       {
        "homeAway": "away",
@@ -203,14 +203,14 @@
         "displayName": "Rensselaer Engineers",
         "abbreviation": "RPI"
        },
-       "score": "0"
+       "score": "2"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/rensselaer-vs-army/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T21:30:55Z"
+   "clockAt": "2026-11-28T22:26:13Z"
   },
   {
    "id": "uscho-397",
@@ -221,8 +221,8 @@
     "type": {
      "state": "in"
     },
-    "period": 1,
-    "displayClock": "2:01"
+    "period": 2,
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -237,7 +237,7 @@
         "displayName": "New Hampshire Wildcats",
         "abbreviation": "UNH"
        },
-       "score": "0"
+       "score": "3"
       },
       {
        "homeAway": "away",
@@ -253,7 +253,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/brown-vs-new-hampshire/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T21:30:55Z"
+   "clockAt": "2026-11-28T22:26:13Z"
   },
   {
    "id": "uscho-944",
@@ -264,8 +264,8 @@
     "type": {
      "state": "in"
     },
-    "period": 1,
-    "displayClock": "1:45"
+    "period": 2,
+    "displayClock": "6:45"
    },
    "competitions": [
     {
@@ -289,54 +289,14 @@
         "displayName": "St. Lawrence Saints",
         "abbreviation": "USL"
        },
-       "score": "0"
+       "score": "3"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-lawrence-vs-rit/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T21:30:55Z"
-  },
-  {
-   "id": "uscho-388",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T22:00:00Z",
-   "status": {
-    "type": {
-     "state": "pre"
-    },
-    "period": 0
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Hart Recreation Center"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "107",
-        "displayName": "Holy Cross Crusaders",
-        "abbreviation": "HC"
-       },
-       "score": null
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2005",
-        "displayName": "Air Force Falcons",
-        "abbreviation": "AFA"
-       },
-       "score": null
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/"
+   "clockAt": "2026-11-28T22:26:13Z"
   },
   {
    "id": "uscho-398",
@@ -345,9 +305,10 @@
    "date": "2026-11-28T22:00:00Z",
    "status": {
     "type": {
-     "state": "pre"
+     "state": "in"
     },
-    "period": 0
+    "period": 1,
+    "displayClock": "4:57"
    },
    "competitions": [
     {
@@ -362,7 +323,7 @@
         "displayName": "Union Garnet Chargers",
         "abbreviation": "UNNY"
        },
-       "score": null
+       "score": "0"
       },
       {
        "homeAway": "away",
@@ -371,12 +332,57 @@
         "displayName": "Ohio State Buckeyes",
         "abbreviation": "OSU"
        },
-       "score": null
+       "score": "1"
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/",
+   "clockSrc": "espn",
+   "clockAt": "2026-11-28T22:26:13Z"
+  },
+  {
+   "id": "uscho-388",
+   "league": "Mens College Hockey",
+   "sport": "ice_hockey",
+   "date": "2026-11-28T22:05:00Z",
+   "status": {
+    "type": {
+     "state": "in"
+    },
+    "period": 1,
+    "displayClock": "5:09"
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Hart Recreation Center"
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "107",
+        "displayName": "Holy Cross Crusaders",
+        "abbreviation": "HC"
+       },
+       "score": "0"
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "2005",
+        "displayName": "Air Force Falcons",
+        "abbreviation": "AFA"
+       },
+       "score": "0"
+      }
+     ]
+    }
+   ],
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/",
+   "clockSrc": "espn",
+   "clockAt": "2026-11-28T22:26:13Z"
   },
   {
    "id": "uscho-399",
