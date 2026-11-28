@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T16:25:18Z",
+ "updated": "2026-11-28T16:59:37Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -12,8 +12,8 @@
     "type": {
      "state": "in"
     },
-    "period": 2,
-    "displayClock": "5:29"
+    "period": 3,
+    "displayClock": "13:38"
    },
    "competitions": [
     {
@@ -28,7 +28,7 @@
         "displayName": "Minnesota Duluth Bulldogs",
         "abbreviation": "UMD"
        },
-       "score": "5"
+       "score": "6"
       },
       {
        "homeAway": "away",
@@ -37,14 +37,14 @@
         "displayName": "Colgate Raiders",
         "abbreviation": "COLG"
        },
-       "score": "0"
+       "score": "1"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/colgate-vs-minnesota-duluth/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T16:25:18Z"
+   "clockAt": "2026-11-28T16:59:37Z"
   },
   {
    "id": "uscho-2657",
