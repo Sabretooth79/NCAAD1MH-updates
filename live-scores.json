@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T23:01:16Z",
+ "updated": "2026-11-28T23:05:16Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -136,7 +136,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "12:51"
+    "displayClock": "10:14"
    },
    "competitions": [
     {
@@ -167,7 +167,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-392",
@@ -179,7 +179,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "5:37"
+    "displayClock": "3:12"
    },
    "competitions": [
     {
@@ -210,7 +210,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/rensselaer-vs-army/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-397",
@@ -222,7 +222,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "6:10"
+    "displayClock": "4:27"
    },
    "competitions": [
     {
@@ -253,7 +253,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/brown-vs-new-hampshire/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-944",
@@ -265,7 +265,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "7:22"
+    "displayClock": "4:49"
    },
    "competitions": [
     {
@@ -280,7 +280,7 @@
         "displayName": "RIT Tigers",
         "abbreviation": "RIT"
        },
-       "score": "1"
+       "score": "2"
       },
       {
        "homeAway": "away",
@@ -296,7 +296,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-lawrence-vs-rit/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-398",
@@ -308,7 +308,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "14:23"
+    "displayClock": "12:14"
    },
    "competitions": [
     {
@@ -339,7 +339,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-388",
@@ -351,7 +351,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "12:58"
+    "displayClock": "10:46"
    },
    "competitions": [
     {
@@ -382,7 +382,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:01:16Z"
+   "clockAt": "2026-11-28T23:05:16Z"
   },
   {
    "id": "uscho-399",
