@@ -702,6 +702,12 @@
   ],
   "CONN": [
    {
+    "title": "Huskies Fall to Providence in Friendship Four Championship",
+    "source": "UConn Athletics",
+    "date": "2026-11-28",
+    "url": "https://uconnhuskies.com/news/2026/11/28/mens-ice-hockey-huskies-fall-to-providence-in-friendship-four-championship"
+   },
+   {
     "title": "Huskies Advance to Friendship Four Championship Game",
     "source": "UConn Athletics",
     "date": "2026-11-27",
@@ -742,12 +748,6 @@
     "source": "UConn Athletics",
     "date": "2026-11-12",
     "url": "https://uconnhuskies.com/news/2026/11/12/mens-ice-hockey-huskies-set-for-matchup-vs-19-northeastern"
-   },
-   {
-    "title": "Huskies Drop Game 2 vs. #9 Providence",
-    "source": "UConn Athletics",
-    "date": "2026-11-07",
-    "url": "https://uconnhuskies.com/news/2026/11/7/mens-ice-hockey-huskies-drop-game-2-vs-9-providence"
    }
   ],
   "COR": [
@@ -1252,6 +1252,12 @@
   ],
   "ME": [
    {
+    "title": "Men's hockey falls to Cornell at Madison Square Garden, 3-2",
+    "source": "Maine Athletics",
+    "date": "2026-11-28",
+    "url": "https://goblackbears.com/news/2026/11/28/mens-ice-hockey-mens-hockey-falls-to-cornell-at-madison-square-garden-3-2"
+   },
+   {
     "title": "PREVIEW: Men's hockey, Cornell set for Saturday showdown at MSG",
     "source": "Maine Athletics",
     "date": "2026-11-22",
@@ -1292,12 +1298,6 @@
     "source": "Maine Athletics",
     "date": "2026-11-14",
     "url": "https://goblackbears.com/news/2026/11/14/mens-ice-hockey-mens-hockey-earns-road-win-at-20-18-vermont"
-   },
-   {
-    "title": "Boija, Black Bears battle to scoreless tie at #20/18 Vermont",
-    "source": "Maine Athletics",
-    "date": "2026-11-13",
-    "url": "https://goblackbears.com/news/2026/11/13/mens-ice-hockey-boija-black-bears-battle-to-scoreless-tie-at-20-18-vermont"
    }
   ],
   "MIA": [
@@ -1722,6 +1722,12 @@
   ],
   "NE": [
    {
+    "title": "No. 16 Men's Hockey Treks To No. 5 Dartmouth",
+    "source": "Northeastern Athletics",
+    "date": "2026-11-28",
+    "url": "https://nuhuskies.com/news/2026/11/28/mens-ice-hockey-no-16-mens-hockey-treks-to-no-5-dartmouth.aspx"
+   },
+   {
     "title": "No. 16 Huskies Outlast Brown, 5-3",
     "source": "Northeastern Athletics",
     "date": "2026-11-24",
@@ -1762,12 +1768,6 @@
     "source": "Northeastern Athletics",
     "date": "2026-11-13",
     "url": "https://nuhuskies.com/news/2026/11/13/mens-ice-hockey-no-19-20-huskies-power-past-uconn-4-1.aspx"
-   },
-   {
-    "title": "No. 19/20 Men's Ice Hockey Visits UConn For Weekend Series",
-    "source": "Northeastern Athletics",
-    "date": "2026-11-12",
-    "url": "https://nuhuskies.com/news/2026/11/12/no-19-20-mens-ice-hockey-visits-uconn-for-weekend-series.aspx"
    }
   ],
   "NIA": [
@@ -2672,6 +2672,12 @@
   ],
   "UMD": [
    {
+    "title": "It's a Big Belfast Bounce Back for No. 3 Bulldogs in 7-1 Win Over Colgate in Friendship Four",
+    "source": "Minnesota Duluth Athletics",
+    "date": "2026-11-28",
+    "url": "https://umdbulldogs.com/news/2026/11/28/mens-hockey-its-a-big-belfast-bounce-back-for-no-3-bulldogs-in-7-1-win-over-colgate-in-friendship-four.aspx"
+   },
+   {
     "title": "No. 9 Providence Upends No. 3 Bulldogs 4-1 in Friendship Four Opener",
     "source": "Minnesota Duluth Athletics",
     "date": "2026-11-27",
@@ -2712,12 +2718,6 @@
     "source": "Minnesota Duluth Athletics",
     "date": "2026-11-18",
     "url": "https://umdbulldogs.com/news/2026/11/18/mens-hockey-nchc-clash-between-no-5-bulldogs-and-arizona-state-set-for-amsoil-this-weekend.aspx"
-   },
-   {
-    "title": "Zam Plante and Carl Axelsson Collar NCHC Weekly Awards",
-    "source": "Minnesota Duluth Athletics",
-    "date": "2026-11-17",
-    "url": "https://umdbulldogs.com/news/2026/11/17/mens-hockey-zam-plante-and-carl-axelsson-collar-nchc-weekly-awards.aspx"
    }
   ],
   "UML": [
@@ -3121,6 +3121,6 @@
    }
   ]
  },
- "updated": "2026-11-28T17:58:52Z",
+ "updated": "2026-11-28T21:59:49Z",
  "version": 1
 }
