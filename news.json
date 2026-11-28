@@ -58,7 +58,7 @@
     "url": "https://goarmywestpoint.com/news/2026/11/27/hockey-begins-two-games-series-at-rpi-friday-at-7"
    },
    {
-    "title": "Five Different Goal Scorers Lead Army Over RPI, 5-2",
+    "title": "Five Different Goal Scorers Lead No.15 Army Over RPI, 5-2",
     "source": "Army Athletics",
     "date": "2026-11-27",
     "url": "https://goarmywestpoint.com/news/2026/11/27/hockey-five-different-goal-scorers-lead-army-over-rpi-5-2"
@@ -102,6 +102,12 @@
   ],
   "ASU": [
    {
+    "title": "Behm and Woo's Historic Nights Lift Hockey to 8-7 Win in Overtime Barnburner",
+    "source": "Arizona State Athletics",
+    "date": "2026-11-28",
+    "url": "https://thesundevils.com/news/2026/11/28/behm-and-woos-historic-nights-lift-hockey-to-8-7-win-in-overtime-barnburner"
+   },
+   {
     "title": "Sun Devil Hockey opens six-game homestand against Alaska Anchorage",
     "source": "Arizona State Athletics",
     "date": "2026-11-25",
@@ -142,12 +148,6 @@
     "source": "Arizona State Athletics",
     "date": "2026-11-04",
     "url": "https://thesundevils.com/news/2026/11/04/hockey-welcomes-no-4-denver-for-hakstols-mullett-arena-debut"
-   },
-   {
-    "title": "Hockey falls 2-1 in series finale at St. Cloud State",
-    "source": "Arizona State Athletics",
-    "date": "2026-10-31",
-    "url": "https://thesundevils.com/news/2026/10/31/hockey-falls-2-1-in-series-finale-at-st-cloud-state"
    }
   ],
   "AUG": [
@@ -652,6 +652,12 @@
   ],
   "COLG": [
    {
+    "title": "Men's Hockey Closes Out Friendship Four",
+    "source": "Colgate Athletics",
+    "date": "2026-11-28",
+    "url": "https://colgateathletics.com/news/2026/11/28/mens-ice-hockey-mens-hockey-closes-out-friendship-four.aspx"
+   },
+   {
     "title": "Men's Hockey Falls in Friendship Four Semifinal",
     "source": "Colgate Athletics",
     "date": "2026-11-27",
@@ -692,12 +698,6 @@
     "source": "Colgate Athletics",
     "date": "2026-11-09",
     "url": "https://colgateathletics.com/news/2026/11/9/mens-ice-hockey-nagel-earns-forward-of-the-week-honors.aspx"
-   },
-   {
-    "title": "Men's Hockey Snatches Point Against No. 6 Quinnipiac",
-    "source": "Colgate Athletics",
-    "date": "2026-11-07",
-    "url": "https://colgateathletics.com/news/2026/11/7/mens-ice-hockey-mens-hockey-snatches-points-against-no-6-quinnipiac.aspx"
    }
   ],
   "CONN": [
@@ -852,7 +852,7 @@
   ],
   "DEN": [
    {
-    "title": "No. 7 Denver Scores Three Third to Beat No. 13 Boston University",
+    "title": "No. 7 Denver Scores Three in Third to Beat No. 13 Boston University",
     "source": "Denver Athletics",
     "date": "2026-11-27",
     "url": "https://denverpioneers.com/news/2026/11/27/no-7-denver-pioneers-hockey-scores-three-third-to-beat-no-13-boston-university"
@@ -2772,6 +2772,12 @@
   ],
   "UND": [
    {
+    "title": "NOTES: No. 4 UND looks to rebound in Saturday's finale against Lindenwood",
+    "source": "North Dakota Athletics",
+    "date": "2026-11-28",
+    "url": "https://fightinghawks.com/news/2026/11/28/mens-hockey-notes-no-4-und-looks-to-rebound-in-saturdays-finale-against-lindenwood.aspx"
+   },
+   {
     "title": "No. 4 North Dakota drops 3-2 decision to Lindenwood in series opener",
     "source": "North Dakota Athletics",
     "date": "2026-11-27",
@@ -2812,12 +2818,6 @@
     "source": "North Dakota Athletics",
     "date": "2026-11-20",
     "url": "https://fightinghawks.com/news/2026/11/20/mens-hockey-big-third-period-leads-no-7-6-north-dakota-past-st-cloud-state-5-3.aspx"
-   },
-   {
-    "title": "NOTES: No. 7/6 UND returns home to battle St. Cloud State",
-    "source": "North Dakota Athletics",
-    "date": "2026-11-19",
-    "url": "https://fightinghawks.com/news/2026/11/19/mens-hockey-notes-no-7-6-und-returns-home-to-battle-st-cloud-state.aspx"
    }
   ],
   "UNH": [
@@ -3121,6 +3121,6 @@
    }
   ]
  },
- "updated": "2026-11-28T14:00:56Z",
+ "updated": "2026-11-28T17:58:52Z",
  "version": 1
 }
