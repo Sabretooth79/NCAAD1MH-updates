@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T23:23:46Z",
+ "updated": "2026-11-28T23:38:40Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -133,10 +133,10 @@
    "date": "2026-11-28T21:00:00Z",
    "status": {
     "type": {
-     "state": "in"
+     "state": "post"
     },
-    "period": 4,
-    "displayClock": "4:43"
+    "displayClock": "0:00",
+    "period": 4
    },
    "competitions": [
     {
@@ -151,7 +151,7 @@
         "displayName": "Bentley Falcons",
         "abbreviation": "BENT"
        },
-       "score": "3"
+       "score": "4"
       },
       {
        "homeAway": "away",
@@ -165,9 +165,7 @@
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/",
-   "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:23:46Z"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/"
   },
   {
    "id": "uscho-397",
@@ -261,7 +259,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "4:09"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -292,7 +290,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:23:46Z"
+   "clockAt": "2026-11-28T23:38:40Z"
   },
   {
    "id": "uscho-388",
@@ -304,7 +302,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "0:50"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -335,7 +333,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:23:46Z"
+   "clockAt": "2026-11-28T23:38:40Z"
   },
   {
    "id": "uscho-399",
@@ -347,7 +345,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "7:34"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -378,7 +376,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:23:46Z"
+   "clockAt": "2026-11-28T23:38:40Z"
   },
   {
    "id": "uscho-390",
