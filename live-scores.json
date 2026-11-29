@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T03:05:16Z",
+ "updated": "2026-11-29T03:19:54Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -701,6 +701,47 @@
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/yale-vs-omaha/"
   },
   {
+   "id": "uscho-947",
+   "league": "Mens College Hockey",
+   "sport": "ice_hockey",
+   "date": "2026-11-29T00:00:00Z",
+   "status": {
+    "type": {
+     "state": "post"
+    },
+    "displayClock": "0:00",
+    "period": 3
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Herb Brooks Arena"
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "2137",
+        "displayName": "Clarkson Golden Knights",
+        "abbreviation": "CLAR"
+       },
+       "score": "1"
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "2771",
+        "displayName": "Merrimack Warriors",
+        "abbreviation": "MRMK"
+       },
+       "score": "4"
+      }
+     ]
+    }
+   ],
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/"
+  },
+  {
    "id": "uscho-393",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
@@ -824,49 +865,6 @@
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/lindenwood-vs-north-dakota/"
   },
   {
-   "id": "uscho-947",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:30:00Z",
-   "status": {
-    "type": {
-     "state": "in"
-    },
-    "period": 3,
-    "displayClock": "0:00"
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Herb Brooks Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2137",
-        "displayName": "Clarkson Golden Knights",
-        "abbreviation": "CLAR"
-       },
-       "score": "1"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2771",
-        "displayName": "Merrimack Warriors",
-        "abbreviation": "MRMK"
-       },
-       "score": "4"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/",
-   "clockSrc": "espn",
-   "clockAt": "2026-11-29T03:05:16Z"
-  },
-  {
    "id": "uscho-405",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
@@ -876,7 +874,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "14:54"
+    "displayClock": "7:09"
    },
    "competitions": [
     {
@@ -900,14 +898,14 @@
         "displayName": "UAF Nanooks",
         "abbreviation": "AKFB"
        },
-       "score": "0"
+       "score": "1"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-vs-colorado-college/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T03:05:16Z"
+   "clockAt": "2026-11-29T03:19:54Z"
   }
  ]
 }
