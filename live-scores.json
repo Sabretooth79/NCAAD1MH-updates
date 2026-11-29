@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T23:51:37Z",
+ "updated": "2026-11-28T23:59:19Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -259,7 +259,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "17:33"
+    "displayClock": "12:48"
    },
    "competitions": [
     {
@@ -290,7 +290,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:51:37Z"
+   "clockAt": "2026-11-28T23:59:19Z"
   },
   {
    "id": "uscho-388",
@@ -302,7 +302,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "13:04"
+    "displayClock": "9:03"
    },
    "competitions": [
     {
@@ -333,7 +333,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:51:37Z"
+   "clockAt": "2026-11-28T23:59:19Z"
   },
   {
    "id": "uscho-399",
@@ -345,7 +345,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "18:52"
+    "displayClock": "14:37"
    },
    "competitions": [
     {
@@ -376,7 +376,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-28T23:51:37Z"
+   "clockAt": "2026-11-28T23:59:19Z"
   },
   {
    "id": "uscho-390",
@@ -546,9 +546,10 @@
    "date": "2026-11-29T00:00:00Z",
    "status": {
     "type": {
-     "state": "pre"
+     "state": "in"
     },
-    "period": 0
+    "period": 1,
+    "displayClock": "20:00"
    },
    "competitions": [
     {
@@ -563,7 +564,7 @@
         "displayName": "Stonehill Skyhawks",
         "abbreviation": "STONEHILL"
        },
-       "score": null
+       "score": "0"
       },
       {
        "homeAway": "away",
@@ -572,12 +573,14 @@
         "displayName": "Miami (OH) RedHawks",
         "abbreviation": "M-OH"
        },
-       "score": null
+       "score": "0"
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/miami-vs-stonehill/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/miami-vs-stonehill/",
+   "clockSrc": "espn",
+   "clockAt": "2026-11-28T23:59:19Z"
   },
   {
    "id": "uscho-402",
