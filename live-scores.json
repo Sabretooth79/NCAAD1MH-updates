@@ -1,142 +1,58 @@
 {
  "version": 1,
- "updated": "2026-11-29T03:35:11Z",
+ "updated": "2026-11-29T16:00:20Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
-   "id": "uscho-961",
+   "id": "uscho-408",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
-   "date": "2026-11-28T15:00:00Z",
+   "date": "2026-11-29T19:00:00Z",
    "status": {
     "type": {
-     "state": "post"
+     "state": "pre"
     },
-    "displayClock": "0:00",
-    "period": 3
+    "period": 0
    },
    "competitions": [
     {
      "venue": {
-      "fullName": "SSE Arena Belfast"
+      "fullName": "Thompson Arena"
      },
      "competitors": [
       {
        "homeAway": "home",
        "team": {
-        "id": "134",
-        "displayName": "Minnesota Duluth Bulldogs",
-        "abbreviation": "UMD"
+        "id": "159",
+        "displayName": "Dartmouth Big Green",
+        "abbreviation": "DART"
        },
-       "score": "7"
+       "score": null
       },
       {
        "homeAway": "away",
        "team": {
-        "id": "2142",
-        "displayName": "Colgate Raiders",
-        "abbreviation": "COLG"
+        "id": "111",
+        "displayName": "Northeastern Huskies",
+        "abbreviation": "NE"
        },
-       "score": "1"
+       "score": null
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/minnesota-duluth-vs-colgate/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-29/northeastern-vs-dartmouth/"
   },
   {
-   "id": "uscho-2657",
+   "id": "uscho-406",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
-   "date": "2026-11-28T17:00:00Z",
+   "date": "2026-11-29T20:00:00Z",
    "status": {
     "type": {
-     "state": "post"
+     "state": "pre"
     },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Madison Square Garden"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "172",
-        "displayName": "Cornell Big Red",
-        "abbreviation": "COR"
-       },
-       "score": "3"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "311",
-        "displayName": "Maine Black Bears",
-        "abbreviation": "ME"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/maine-vs-cornell/"
-  },
-  {
-   "id": "uscho-965",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T19:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "SSE Arena Belfast"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2507",
-        "displayName": "Providence Friars",
-        "abbreviation": "PROV"
-       },
-       "score": "3"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "41",
-        "displayName": "UConn Huskies",
-        "abbreviation": "CONN"
-       },
-       "score": "1"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/providence-vs-connecticut/"
-  },
-  {
-   "id": "uscho-389",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T21:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 4
+    "period": 0
    },
    "competitions": [
     {
@@ -151,7 +67,7 @@
         "displayName": "Bentley Falcons",
         "abbreviation": "BENT"
        },
-       "score": "4"
+       "score": null
       },
       {
        "homeAway": "away",
@@ -160,270 +76,103 @@
         "displayName": "Long Island Sharks",
         "abbreviation": "LIU"
        },
-       "score": "3"
+       "score": null
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/liu-vs-bentley/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-29/liu-vs-bentley/"
   },
   {
-   "id": "uscho-397",
+   "id": "uscho-409",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
-   "date": "2026-11-28T21:00:00Z",
+   "date": "2026-11-29T21:00:00Z",
    "status": {
     "type": {
-     "state": "post"
+     "state": "pre"
     },
-    "displayClock": "0:00",
-    "period": 3
+    "period": 0
    },
    "competitions": [
     {
      "venue": {
-      "fullName": "Whittemore Center"
+      "fullName": "Bright-Landry Hockey Center"
      },
      "competitors": [
       {
        "homeAway": "home",
        "team": {
-        "id": "160",
-        "displayName": "New Hampshire Wildcats",
-        "abbreviation": "UNH"
+        "id": "108",
+        "displayName": "Harvard Crimson",
+        "abbreviation": "HARV"
        },
-       "score": "3"
+       "score": null
       },
       {
        "homeAway": "away",
        "team": {
-        "id": "225",
-        "displayName": "Brown Bears",
-        "abbreviation": "BRWN"
+        "id": "103",
+        "displayName": "Boston College Eagles",
+        "abbreviation": "BC"
        },
-       "score": "2"
+       "score": null
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/brown-vs-new-hampshire/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-29/boston-college-vs-harvard/"
   },
   {
-   "id": "uscho-944",
+   "id": "uscho-410",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
-   "date": "2026-11-28T21:00:00Z",
+   "date": "2026-11-29T21:00:00Z",
    "status": {
     "type": {
-     "state": "post"
+     "state": "pre"
     },
-    "displayClock": "0:00",
-    "period": 3
+    "period": 0
    },
    "competitions": [
     {
      "venue": {
-      "fullName": "Herb Brooks Arena"
+      "fullName": "Hobey Baker Rink"
      },
      "competitors": [
       {
        "homeAway": "home",
        "team": {
-        "id": "178",
-        "displayName": "RIT Tigers",
-        "abbreviation": "RIT"
+        "id": "163",
+        "displayName": "Princeton Tigers",
+        "abbreviation": "PRIN"
        },
-       "score": "2"
+       "score": null
       },
       {
        "homeAway": "away",
        "team": {
-        "id": "2779",
-        "displayName": "St. Lawrence Saints",
-        "abbreviation": "USL"
+        "id": "2514",
+        "displayName": "Quinnipiac Bobcats",
+        "abbreviation": "QUIN"
        },
-       "score": "3"
+       "score": null
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-lawrence-vs-rit/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-29/quinnipiac-vs-princeton/"
   },
   {
-   "id": "uscho-388",
+   "id": "uscho-407",
    "league": "Mens College Hockey",
    "sport": "ice_hockey",
-   "date": "2026-11-28T22:00:00Z",
+   "date": "2026-11-29T23:00:00Z",
    "status": {
     "type": {
-     "state": "post"
+     "state": "pre"
     },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Hart Recreation Center"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "107",
-        "displayName": "Holy Cross Crusaders",
-        "abbreviation": "HC"
-       },
-       "score": "1"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2005",
-        "displayName": "Air Force Falcons",
-        "abbreviation": "AFA"
-       },
-       "score": "4"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/air-force-vs-holy-cross/"
-  },
-  {
-   "id": "uscho-398",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T22:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "M&T Bank Center"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2785",
-        "displayName": "Union Garnet Chargers",
-        "abbreviation": "UNNY"
-       },
-       "score": "3"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "194",
-        "displayName": "Ohio State Buckeyes",
-        "abbreviation": "OSU"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ohio-state-vs-union/"
-  },
-  {
-   "id": "uscho-399",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-28T23:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 4
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Agganis Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "104",
-        "displayName": "Boston University Terriers",
-        "abbreviation": "BU"
-       },
-       "score": "3"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2172",
-        "displayName": "Denver Pioneers",
-        "abbreviation": "DEN"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/"
-  },
-  {
-   "id": "uscho-390",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Clearview Ice Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2523",
-        "displayName": "Robert Morris Colonials",
-        "abbreviation": "RMU"
-       },
-       "score": "5"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "315",
-        "displayName": "Niagara Purple Eagles",
-        "abbreviation": "NIA"
-       },
-       "score": "0"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/niagara-vs-robert-morris/"
-  },
-  {
-   "id": "uscho-391",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
+    "period": 0
    },
    "competitions": [
     {
@@ -438,7 +187,7 @@
         "displayName": "Wisconsin Badgers",
         "abbreviation": "WISC"
        },
-       "score": "7"
+       "score": null
       },
       {
        "homeAway": "away",
@@ -447,463 +196,12 @@
         "displayName": "Canisius Golden Griffins",
         "abbreviation": "CAN"
        },
-       "score": "2"
+       "score": null
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/canisius-vs-wisconsin/"
-  },
-  {
-   "id": "uscho-392",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Tate Rink"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "349",
-        "displayName": "Army Black Knights",
-        "abbreviation": "ARMY"
-       },
-       "score": "6"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2528",
-        "displayName": "Rensselaer Engineers",
-        "abbreviation": "RPI"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/rensselaer-vs-army/"
-  },
-  {
-   "id": "uscho-396",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Yost Ice Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "130",
-        "displayName": "Michigan Wolverines",
-        "abbreviation": "MICH"
-       },
-       "score": "8"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2222",
-        "displayName": "Ferris State Bulldogs",
-        "abbreviation": "FRST"
-       },
-       "score": "3"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ferris-state-vs-michigan/"
-  },
-  {
-   "id": "uscho-401",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Warrior Ice Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "284",
-        "displayName": "Stonehill Skyhawks",
-        "abbreviation": "STONEHILL"
-       },
-       "score": "0"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "193",
-        "displayName": "Miami (OH) RedHawks",
-        "abbreviation": "M-OH"
-       },
-       "score": "3"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/miami-vs-stonehill/"
-  },
-  {
-   "id": "uscho-402",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Mullett Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "9",
-        "displayName": "Arizona State Sun Devils",
-        "abbreviation": "ASU"
-       },
-       "score": "5"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "1",
-        "displayName": "Alaska Anchorage Seawolves",
-        "abbreviation": "UAA"
-       },
-       "score": "4"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-anchorage-vs-arizona-state/"
-  },
-  {
-   "id": "uscho-403",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Gutterson Fieldhouse"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "261",
-        "displayName": "Vermont Catamounts",
-        "abbreviation": "UVM"
-       },
-       "score": "1"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2594",
-        "displayName": "St. Cloud State Huskies",
-        "abbreviation": "SCSU"
-       },
-       "score": "2"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-cloud-state-vs-vermont/"
-  },
-  {
-   "id": "uscho-404",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 4
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Baxter Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2437",
-        "displayName": "Omaha Mavericks",
-        "abbreviation": "OMA"
-       },
-       "score": "4"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "43",
-        "displayName": "Yale Bulldogs",
-        "abbreviation": "YALE"
-       },
-       "score": "3"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/yale-vs-omaha/"
-  },
-  {
-   "id": "uscho-947",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Herb Brooks Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2137",
-        "displayName": "Clarkson Golden Knights",
-        "abbreviation": "CLAR"
-       },
-       "score": "1"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2771",
-        "displayName": "Merrimack Warriors",
-        "abbreviation": "MRMK"
-       },
-       "score": "4"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/"
-  },
-  {
-   "id": "uscho-393",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:07:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 4
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Lee & Penny Anderson Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2900",
-        "displayName": "St. Thomas Tommies",
-        "abbreviation": "STMN"
-       },
-       "score": "2"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "132",
-        "displayName": "Bemidji State Beavers",
-        "abbreviation": "BST"
-       },
-       "score": "1"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/bemidji-state-vs-st-thomas/"
-  },
-  {
-   "id": "uscho-394",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:07:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Mayo Clinic Health System Event Center"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2364",
-        "displayName": "Minnesota State Mavericks",
-        "abbreviation": "MNST"
-       },
-       "score": "3"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "135",
-        "displayName": "Minnesota Golden Gophers",
-        "abbreviation": "MINN"
-       },
-       "score": "5"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/minnesota-vs-minnesota-state/"
-  },
-  {
-   "id": "uscho-400",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T00:07:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Ralph Engelstad Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "155",
-        "displayName": "North Dakota Fighting Hawks",
-        "abbreviation": "UND"
-       },
-       "score": "7"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2815",
-        "displayName": "Lindenwood Lions",
-        "abbreviation": "LIN"
-       },
-       "score": "0"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/lindenwood-vs-north-dakota/"
-  },
-  {
-   "id": "uscho-405",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-29T01:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Ed Robson Arena"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "2144",
-        "displayName": "Colorado College Tigers",
-        "abbreviation": "COLC"
-       },
-       "score": "4"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "298",
-        "displayName": "UAF Nanooks",
-        "abbreviation": "AKFB"
-       },
-       "score": "1"
-      }
-     ]
-    }
-   ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-vs-colorado-college/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-29/canisius-vs-wisconsin/"
   }
  ]
 }
