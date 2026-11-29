@@ -3367,8 +3367,16 @@
    "tier": "official-conference",
    "title": "Holy Cross 4, Air Force 3 - Nov. 27, 2026",
    "url": "https://www.youtube.com/watch?v=eYhmqcNpYjQ"
+  },
+  {
+   "away": "AF",
+   "date": "2026-11-28",
+   "home": "HC",
+   "tier": "official-conference",
+   "title": "Air Force 4, Holy Cross 1 - Nov. 28, 2026",
+   "url": "https://www.youtube.com/watch?v=7QEgiC-Oeso"
   }
  ],
- "updated": "2026-11-29T19:45:09Z",
+ "updated": "2026-11-29T20:11:24Z",
  "version": 1
 }
