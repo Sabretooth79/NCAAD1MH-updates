@@ -3239,8 +3239,24 @@
       "tier": "official",
       "title": "Highlights: Men's Ice Hockey vs. Denver (11/28/26)",
       "url": "https://www.youtube.com/watch?v=-bS9bughW3s"
+    },
+    {
+      "away": "FSU",
+      "date": "2026-11-28",
+      "home": "MICH",
+      "tier": "aggregator",
+      "title": "Michigan vs Ferris State | NCAA College Hockey | Highlights - November 28, 2026",
+      "url": "https://www.youtube.com/watch?v=Wif9NbG7pdc"
+    },
+    {
+      "away": "CAN",
+      "date": "2026-11-28",
+      "home": "WIS",
+      "tier": "aggregator",
+      "title": "Wisconsin vs Canisius | NCAA College Hockey | Highlights - November 28, 2026",
+      "url": "https://www.youtube.com/watch?v=2kceQokJsm4"
     }
   ],
-  "updated": "2026-11-29T02:09:37Z",
+  "updated": "2026-11-29T02:32:43Z",
   "version": 1
 }
