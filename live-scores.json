@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T02:30:09Z",
+ "updated": "2026-11-29T02:35:13Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -505,7 +505,7 @@
      "state": "in"
     },
     "period": 4,
-    "displayClock": "3:41"
+    "displayClock": "0:04"
    },
    "competitions": [
     {
@@ -536,7 +536,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/bemidji-state-vs-st-thomas/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   },
   {
    "id": "uscho-396",
@@ -630,7 +630,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "2:22"
+    "displayClock": "0:23"
    },
    "competitions": [
     {
@@ -654,14 +654,14 @@
         "displayName": "Alaska Anchorage Seawolves",
         "abbreviation": "UAA"
        },
-       "score": "2"
+       "score": "4"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-anchorage-vs-arizona-state/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   },
   {
    "id": "uscho-403",
@@ -714,7 +714,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "7:04"
+    "displayClock": "4:33"
    },
    "competitions": [
     {
@@ -745,7 +745,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/yale-vs-omaha/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   },
   {
    "id": "uscho-394",
@@ -798,7 +798,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "9:45"
+    "displayClock": "6:10"
    },
    "competitions": [
     {
@@ -813,7 +813,7 @@
         "displayName": "North Dakota Fighting Hawks",
         "abbreviation": "UND"
        },
-       "score": "5"
+       "score": "6"
       },
       {
        "homeAway": "away",
@@ -829,7 +829,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/lindenwood-vs-north-dakota/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   },
   {
    "id": "uscho-947",
@@ -841,7 +841,7 @@
      "state": "in"
     },
     "period": 3,
-    "displayClock": "16:10"
+    "displayClock": "13:24"
    },
    "competitions": [
     {
@@ -872,7 +872,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   },
   {
    "id": "uscho-405",
@@ -884,7 +884,7 @@
      "state": "in"
     },
     "period": 2,
-    "displayClock": "4:14"
+    "displayClock": "2:48"
    },
    "competitions": [
     {
@@ -899,7 +899,7 @@
         "displayName": "Colorado College Tigers",
         "abbreviation": "COLC"
        },
-       "score": "3"
+       "score": "4"
       },
       {
        "homeAway": "away",
@@ -915,7 +915,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-vs-colorado-college/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T02:30:09Z"
+   "clockAt": "2026-11-29T02:35:13Z"
   }
  ]
 }
