@@ -1,504 +1,504 @@
 {
  "version": 1,
  "source": "College Hockey News NPI",
- "updated": "2026-11-28T23:58:37Z",
+ "updated": "2026-11-29T03:58:31Z",
  "asOf": "2026-11-28",
  "teams": [
   {
    "key": "DART",
    "rank": 1,
-   "npi": 63.57,
+   "npi": 63.54,
    "record": "7-0-0",
    "wtWinPct": 1.0,
-   "qwb": 0.487
+   "qwb": 0.516
   },
   {
    "key": "MICH",
    "rank": 2,
-   "npi": 60.42,
-   "record": "12-2-0",
-   "wtWinPct": 0.848,
-   "qwb": 0.663
+   "npi": 60.2,
+   "record": "13-2-0",
+   "wtWinPct": 0.857,
+   "qwb": 0.591
   },
   {
    "key": "AUG",
    "rank": 3,
-   "npi": 59.77,
+   "npi": 59.7,
    "record": "11-0-3",
    "wtWinPct": 0.783,
-   "qwb": 0.594
+   "qwb": 0.587
   },
   {
    "key": "WIS",
    "rank": 4,
-   "npi": 59.23,
-   "record": "10-1-1",
-   "wtWinPct": 0.86,
-   "qwb": 0.141
+   "npi": 59.37,
+   "record": "11-1-1",
+   "wtWinPct": 0.869,
+   "qwb": 0.144
   },
   {
    "key": "PROV",
    "rank": 5,
-   "npi": 59.1,
+   "npi": 59.24,
    "record": "12-2-0",
    "wtWinPct": 0.832,
-   "qwb": 0.373
+   "qwb": 0.42
   },
   {
    "key": "QUIN",
    "rank": 6,
-   "npi": 57.38,
+   "npi": 57.35,
    "record": "9-3-1",
    "wtWinPct": 0.73,
-   "qwb": 0.716
+   "qwb": 0.744
   },
   {
    "key": "UMD",
    "rank": 7,
-   "npi": 56.63,
+   "npi": 57.09,
    "record": "12-4-2",
    "wtWinPct": 0.716,
-   "qwb": 0.448
+   "qwb": 0.507
   },
   {
    "key": "MSU",
    "rank": 8,
-   "npi": 56.59,
+   "npi": 56.58,
    "record": "7-4-1",
    "wtWinPct": 0.674,
-   "qwb": 0.655
+   "qwb": 0.669
   },
   {
    "key": "ARMY",
    "rank": 9,
-   "npi": 56.57,
+   "npi": 56.58,
    "record": "10-2-0",
    "wtWinPct": 0.803,
-   "qwb": 0.27
-  },
-  {
-   "key": "DEN",
-   "rank": 10,
-   "npi": 56.22,
-   "record": "10-3-2",
-   "wtWinPct": 0.697,
-   "qwb": 0.27
+   "qwb": 0.269
   },
   {
    "key": "MIA",
+   "rank": 10,
+   "npi": 56.46,
+   "record": "12-4-0",
+   "wtWinPct": 0.73,
+   "qwb": 0.354
+  },
+  {
+   "key": "DEN",
    "rank": 11,
-   "npi": 56.05,
-   "record": "11-4-0",
-   "wtWinPct": 0.709,
-   "qwb": 0.343
+   "npi": 55.92,
+   "record": "10-4-2",
+   "wtWinPct": 0.684,
+   "qwb": 0.247
   },
   {
    "key": "NE",
    "rank": 12,
-   "npi": 55.55,
+   "npi": 55.44,
    "record": "8-3-0",
    "wtWinPct": 0.766,
-   "qwb": 0.082
-  },
-  {
-   "key": "OMA",
-   "rank": 13,
-   "npi": 55.38,
-   "record": "7-5-1",
-   "wtWinPct": 0.593,
-   "qwb": 0.756
+   "qwb": 0.075
   },
   {
    "key": "MTU",
-   "rank": 14,
-   "npi": 55.26,
+   "rank": 13,
+   "npi": 55.4,
    "record": "9-3-2",
    "wtWinPct": 0.678,
-   "qwb": 0.379
+   "qwb": 0.414
+  },
+  {
+   "key": "OMA",
+   "rank": 14,
+   "npi": 55.35,
+   "record": "8-5-1",
+   "wtWinPct": 0.587,
+   "qwb": 0.734
   },
   {
    "key": "WMU",
    "rank": 15,
-   "npi": 54.76,
+   "npi": 54.96,
    "record": "8-4-1",
    "wtWinPct": 0.648,
-   "qwb": 0.165
+   "qwb": 0.222
   },
   {
    "key": "UND",
    "rank": 16,
-   "npi": 54.28,
-   "record": "9-4-1",
-   "wtWinPct": 0.667,
-   "qwb": 0.142
+   "npi": 54.86,
+   "record": "10-4-1",
+   "wtWinPct": 0.686,
+   "qwb": 0.141
   },
   {
    "key": "UNNY",
    "rank": 17,
-   "npi": 53.32,
-   "record": "7-7-0",
-   "wtWinPct": 0.603,
-   "qwb": 0.517
-  },
-  {
-   "key": "UVM",
-   "rank": 18,
-   "npi": 53.26,
-   "record": "8-4-2",
-   "wtWinPct": 0.603,
-   "qwb": 0.159
+   "npi": 53.76,
+   "record": "8-7-0",
+   "wtWinPct": 0.625,
+   "qwb": 0.544
   },
   {
    "key": "MRMK",
-   "rank": 19,
-   "npi": 53.13,
-   "record": "8-4-2",
-   "wtWinPct": 0.569,
-   "qwb": 0.086
-  },
-  {
-   "key": "BC",
-   "rank": 20,
-   "npi": 52.94,
-   "record": "7-5-2",
-   "wtWinPct": 0.557,
-   "qwb": 0.406
-  },
-  {
-   "key": "BU",
-   "rank": 21,
-   "npi": 52.88,
-   "record": "8-6-1",
-   "wtWinPct": 0.518,
-   "qwb": 0.56
-  },
-  {
-   "key": "OSU",
-   "rank": 22,
-   "npi": 52.82,
-   "record": "5-8-0",
-   "wtWinPct": 0.459,
-   "qwb": 1.057
+   "rank": 18,
+   "npi": 53.74,
+   "record": "9-4-2",
+   "wtWinPct": 0.6,
+   "qwb": 0.078
   },
   {
    "key": "MINN",
-   "rank": 23,
-   "npi": 52.4,
-   "record": "6-4-3",
-   "wtWinPct": 0.51,
-   "qwb": 0.738
+   "rank": 19,
+   "npi": 53.38,
+   "record": "7-4-3",
+   "wtWinPct": 0.556,
+   "qwb": 0.716
+  },
+  {
+   "key": "BU",
+   "rank": 20,
+   "npi": 52.91,
+   "record": "9-6-1",
+   "wtWinPct": 0.518,
+   "qwb": 0.656
+  },
+  {
+   "key": "BC",
+   "rank": 21,
+   "npi": 52.76,
+   "record": "7-5-2",
+   "wtWinPct": 0.557,
+   "qwb": 0.346
   },
   {
    "key": "CC",
+   "rank": 22,
+   "npi": 52.3,
+   "record": "8-7-1",
+   "wtWinPct": 0.542,
+   "qwb": 0.318
+  },
+  {
+   "key": "OSU",
+   "rank": 23,
+   "npi": 52.13,
+   "record": "5-9-0",
+   "wtWinPct": 0.433,
+   "qwb": 1.008
+  },
+  {
+   "key": "UVM",
    "rank": 24,
-   "npi": 51.54,
-   "record": "7-7-1",
-   "wtWinPct": 0.517,
-   "qwb": 0.313
+   "npi": 51.88,
+   "record": "8-5-2",
+   "wtWinPct": 0.555,
+   "qwb": 0.132
+  },
+  {
+   "key": "YALE",
+   "rank": 25,
+   "npi": 51.67,
+   "record": "5-4-0",
+   "wtWinPct": 0.54,
+   "qwb": 0.413
   },
   {
    "key": "UNH",
-   "rank": 25,
-   "npi": 51.36,
+   "rank": 26,
+   "npi": 51.28,
    "record": "8-6-1",
    "wtWinPct": 0.546,
-   "qwb": 0.32
+   "qwb": 0.295
   },
   {
    "key": "BGSU",
-   "rank": 26,
-   "npi": 51.32,
+   "rank": 27,
+   "npi": 51.24,
    "record": "7-8-0",
    "wtWinPct": 0.501,
    "qwb": 0.0
   },
   {
-   "key": "YALE",
-   "rank": 27,
-   "npi": 51.25,
-   "record": "5-3-0",
-   "wtWinPct": 0.547,
-   "qwb": 0.153
-  },
-  {
-   "key": "CLAR",
+   "key": "RMU",
    "rank": 28,
-   "npi": 51.21,
-   "record": "7-5-1",
-   "wtWinPct": 0.568,
-   "qwb": 0.185
+   "npi": 50.73,
+   "record": "7-8-0",
+   "wtWinPct": 0.528,
+   "qwb": 0.0
   },
   {
    "key": "ND",
    "rank": 29,
-   "npi": 50.73,
+   "npi": 50.65,
    "record": "7-8-1",
    "wtWinPct": 0.434,
-   "qwb": 0.291
-  },
-  {
-   "key": "UAF",
-   "rank": 30,
-   "npi": 50.44,
-   "record": "5-8-0",
-   "wtWinPct": 0.452,
-   "qwb": 0.179
+   "qwb": 0.288
   },
   {
    "key": "BENT",
-   "rank": 31,
-   "npi": 50.33,
+   "rank": 30,
+   "npi": 50.4,
    "record": "8-6-0",
    "wtWinPct": 0.531,
-   "qwb": 0.084
+   "qwb": 0.033
   },
   {
-   "key": "ME",
-   "rank": 32,
+   "key": "SCSU",
+   "rank": 31,
    "npi": 50.22,
-   "record": "6-8-1",
-   "wtWinPct": 0.471,
-   "qwb": 0.346
+   "record": "4-10-1",
+   "wtWinPct": 0.397,
+   "qwb": 0.385
+  },
+  {
+   "key": "CLAR",
+   "rank": 32,
+   "npi": 50.11,
+   "record": "7-6-1",
+   "wtWinPct": 0.525,
+   "qwb": 0.136
+  },
+  {
+   "key": "ASU",
+   "rank": 33,
+   "npi": 50.08,
+   "record": "7-7-0",
+   "wtWinPct": 0.517,
+   "qwb": 0.382
   },
   {
    "key": "NMI",
-   "rank": 33,
-   "npi": 50.09,
+   "rank": 34,
+   "npi": 50.04,
    "record": "6-7-1",
    "wtWinPct": 0.444,
-   "qwb": 0.213
-  },
-  {
-   "key": "NIA",
-   "rank": 34,
-   "npi": 50.05,
-   "record": "9-5-2",
-   "wtWinPct": 0.514,
-   "qwb": 0.09
+   "qwb": 0.226
   },
   {
    "key": "HAR",
    "rank": 35,
-   "npi": 49.95,
+   "npi": 50.01,
    "record": "4-5-0",
    "wtWinPct": 0.432,
-   "qwb": 0.121
+   "qwb": 0.146
   },
   {
-   "key": "RMU",
+   "key": "ME",
    "rank": 36,
-   "npi": 49.94,
-   "record": "6-8-0",
-   "wtWinPct": 0.501,
-   "qwb": 0.0
+   "npi": 49.86,
+   "record": "6-8-1",
+   "wtWinPct": 0.471,
+   "qwb": 0.301
+  },
+  {
+   "key": "UAF",
+   "rank": 37,
+   "npi": 49.78,
+   "record": "5-9-0",
+   "wtWinPct": 0.425,
+   "qwb": 0.191
   },
   {
    "key": "STMN",
-   "rank": 37,
-   "npi": 49.81,
-   "record": "6-6-1",
-   "wtWinPct": 0.461,
-   "qwb": 0.389
-  },
-  {
-   "key": "ASU",
    "rank": 38,
-   "npi": 49.65,
-   "record": "6-7-0",
-   "wtWinPct": 0.488,
-   "qwb": 0.399
+   "npi": 49.69,
+   "record": "7-6-1",
+   "wtWinPct": 0.465,
+   "qwb": 0.365
   },
   {
    "key": "CONN",
    "rank": 39,
-   "npi": 49.41,
+   "npi": 49.56,
    "record": "6-9-1",
    "wtWinPct": 0.367,
-   "qwb": 0.523
+   "qwb": 0.563
   },
   {
    "key": "PRIN",
    "rank": 40,
-   "npi": 49.27,
+   "npi": 49.38,
    "record": "4-4-1",
    "wtWinPct": 0.516,
    "qwb": 0.0
   },
   {
-   "key": "SCSU",
+   "key": "NIA",
    "rank": 41,
-   "npi": 48.89,
-   "record": "3-10-1",
-   "wtWinPct": 0.344,
-   "qwb": 0.472
-  },
-  {
-   "key": "MNST",
-   "rank": 42,
-   "npi": 48.75,
-   "record": "4-8-3",
-   "wtWinPct": 0.403,
-   "qwb": 0.068
+   "npi": 49.28,
+   "record": "9-6-2",
+   "wtWinPct": 0.489,
+   "qwb": 0.09
   },
   {
    "key": "LSS",
-   "rank": 43,
-   "npi": 48.59,
+   "rank": 42,
+   "npi": 48.58,
    "record": "4-5-3",
    "wtWinPct": 0.492,
-   "qwb": 0.174
+   "qwb": 0.18
   },
   {
-   "key": "HC",
-   "rank": 44,
-   "npi": 47.95,
-   "record": "6-10-0",
-   "wtWinPct": 0.372,
-   "qwb": 0.0
+   "key": "MNST",
+   "rank": 43,
+   "npi": 48.29,
+   "record": "4-9-3",
+   "wtWinPct": 0.374,
+   "qwb": 0.082
   },
   {
    "key": "MASS",
-   "rank": 45,
-   "npi": 47.75,
+   "rank": 44,
+   "npi": 47.74,
    "record": "5-9-1",
    "wtWinPct": 0.348,
-   "qwb": 0.165
+   "qwb": 0.161
+  },
+  {
+   "key": "AF",
+   "rank": 45,
+   "npi": 47.56,
+   "record": "6-10-0",
+   "wtWinPct": 0.388,
+   "qwb": 0.174
   },
   {
    "key": "SHU",
    "rank": 46,
-   "npi": 47.35,
+   "npi": 47.24,
    "record": "6-8-0",
    "wtWinPct": 0.394,
-   "qwb": 0.069
+   "qwb": 0.043
+  },
+  {
+   "key": "HC",
+   "rank": 47,
+   "npi": 47.07,
+   "record": "6-11-0",
+   "wtWinPct": 0.345,
+   "qwb": 0.0
   },
   {
    "key": "COR",
-   "rank": 47,
-   "npi": 47.18,
+   "rank": 48,
+   "npi": 47.05,
    "record": "4-5-0",
    "wtWinPct": 0.395,
    "qwb": 0.0
   },
   {
    "key": "RPI",
-   "rank": 48,
-   "npi": 46.68,
+   "rank": 49,
+   "npi": 46.61,
    "record": "5-10-1",
    "wtWinPct": 0.361,
-   "qwb": 0.072
-  },
-  {
-   "key": "UML",
-   "rank": 49,
-   "npi": 46.59,
-   "record": "4-10-0",
-   "wtWinPct": 0.334,
-   "qwb": 0.169
-  },
-  {
-   "key": "CAN",
-   "rank": 50,
-   "npi": 46.5,
-   "record": "4-8-2",
-   "wtWinPct": 0.431,
-   "qwb": 0.008
+   "qwb": 0.046
   },
   {
    "key": "SLU",
-   "rank": 51,
-   "npi": 46.44,
+   "rank": 50,
+   "npi": 46.53,
    "record": "3-5-1",
    "wtWinPct": 0.395,
-   "qwb": 0.135
+   "qwb": 0.161
   },
   {
-   "key": "AF",
-   "rank": 52,
-   "npi": 46.4,
-   "record": "5-10-0",
-   "wtWinPct": 0.338,
-   "qwb": 0.188
+   "key": "UML",
+   "rank": 51,
+   "npi": 46.44,
+   "record": "4-10-0",
+   "wtWinPct": 0.334,
+   "qwb": 0.134
   },
   {
    "key": "LIN",
-   "rank": 53,
-   "npi": 46.24,
-   "record": "4-10-1",
-   "wtWinPct": 0.324,
-   "qwb": 0.27
+   "rank": 52,
+   "npi": 46.25,
+   "record": "4-11-1",
+   "wtWinPct": 0.307,
+   "qwb": 0.297
   },
   {
-   "key": "FSU",
-   "rank": 54,
-   "npi": 46.05,
-   "record": "1-9-3",
-   "wtWinPct": 0.262,
-   "qwb": 0.534
+   "key": "CAN",
+   "rank": 53,
+   "npi": 46.16,
+   "record": "4-9-2",
+   "wtWinPct": 0.406,
+   "qwb": 0.0
   },
   {
    "key": "LIU",
-   "rank": 55,
-   "npi": 45.95,
+   "rank": 54,
+   "npi": 46.08,
    "record": "4-10-0",
    "wtWinPct": 0.354,
    "qwb": 0.0
   },
   {
+   "key": "FSU",
+   "rank": 55,
+   "npi": 46.04,
+   "record": "1-10-3",
+   "wtWinPct": 0.246,
+   "qwb": 0.504
+  },
+  {
    "key": "RIT",
    "rank": 56,
-   "npi": 45.49,
+   "npi": 45.34,
    "record": "3-10-1",
    "wtWinPct": 0.313,
    "qwb": 0.0
   },
   {
-   "key": "STO",
-   "rank": 57,
-   "npi": 45.45,
-   "record": "5-7-0",
-   "wtWinPct": 0.3,
-   "qwb": 0.19
-  },
-  {
    "key": "PSU",
-   "rank": 58,
-   "npi": 44.96,
+   "rank": 57,
+   "npi": 45.15,
    "record": "2-11-2",
    "wtWinPct": 0.22,
-   "qwb": 0.049
+   "qwb": 0.084
+  },
+  {
+   "key": "STO",
+   "rank": 58,
+   "npi": 45.1,
+   "record": "5-8-0",
+   "wtWinPct": 0.273,
+   "qwb": 0.168
   },
   {
    "key": "COLG",
    "rank": 59,
-   "npi": 43.8,
+   "npi": 43.75,
    "record": "4-12-0",
    "wtWinPct": 0.261,
-   "qwb": 0.216
+   "qwb": 0.222
+  },
+  {
+   "key": "BEM",
+   "rank": 60,
+   "npi": 43.59,
+   "record": "2-10-3",
+   "wtWinPct": 0.219,
+   "qwb": 0.0
   },
   {
    "key": "BRWN",
-   "rank": 60,
-   "npi": 43.55,
+   "rank": 61,
+   "npi": 43.58,
    "record": "2-7-0",
    "wtWinPct": 0.211,
    "qwb": 0.0
   },
   {
-   "key": "BEM",
-   "rank": 61,
-   "npi": 43.06,
-   "record": "2-9-3",
-   "wtWinPct": 0.2,
-   "qwb": 0.0
-  },
-  {
    "key": "UAA",
    "rank": 62,
-   "npi": 42.95,
-   "record": "1-14-0",
-   "wtWinPct": 0.129,
-   "qwb": 0.186
+   "npi": 42.66,
+   "record": "1-15-0",
+   "wtWinPct": 0.122,
+   "qwb": 0.19
   }
  ]
 }
