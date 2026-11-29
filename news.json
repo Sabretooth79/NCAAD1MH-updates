@@ -2,6 +2,12 @@
  "news": {
   "AF": [
    {
+    "title": "Solomon stops 34 in 4-1 win over Holy Cross",
+    "source": "Air Force Athletics",
+    "date": "2026-11-28",
+    "url": "https://goairforcefalcons.com/news/2026/11/28/mens-ice-hockey-solomon-stops-34-in-4-1-win-over-holy-cross"
+   },
+   {
     "title": "First period sinks Falcons in 4-1 loss at Holy Cross",
     "source": "Air Force Athletics",
     "date": "2026-11-27",
@@ -42,12 +48,6 @@
     "source": "Air Force Athletics",
     "date": "2026-11-12",
     "url": "https://goairforcefalcons.com/news/2026/11/12/mens-ice-hockey-sajevics-overtime-winner-gives-air-force-4-3-win-over-bentley"
-   },
-   {
-    "title": "Air Force-Bentley digital hockey game program available",
-    "source": "Air Force Athletics",
-    "date": "2026-11-11",
-    "url": "https://goairforcefalcons.com/news/2026/11/11/mens-ice-hockey-air-force-bentley-digital-hockey-game-program-available"
    }
   ],
   "ARMY": [
@@ -102,6 +102,12 @@
   ],
   "ASU": [
    {
+    "title": "Hockey completes sweep of Alaska Anchorage with 5-4 victory",
+    "source": "Arizona State Athletics",
+    "date": "2026-11-28",
+    "url": "https://thesundevils.com/news/2026/11/28/hockey-completes-sweep-of-alaska-anchorage-with-5-4-victory"
+   },
+   {
     "title": "Behm and Woo's Historic Nights Lift Hockey to 8-7 Win in Overtime Barnburner",
     "source": "Arizona State Athletics",
     "date": "2026-11-28",
@@ -142,12 +148,6 @@
     "source": "Arizona State Athletics",
     "date": "2026-11-06",
     "url": "https://thesundevils.com/news/2026/11/06/hockey-drops-series-opener-to-no-4-denver"
-   },
-   {
-    "title": "Hockey welcomes No. 4 Denver for Hakstol's Mullett Arena debut",
-    "source": "Arizona State Athletics",
-    "date": "2026-11-04",
-    "url": "https://thesundevils.com/news/2026/11/04/hockey-welcomes-no-4-denver-for-hakstols-mullett-arena-debut"
    }
   ],
   "AUG": [
@@ -252,6 +252,12 @@
   ],
   "BEM": [
    {
+    "title": "Tommies stun Beavers in overtime",
+    "source": "Bemidji State Athletics",
+    "date": "2026-11-28",
+    "url": "https://bsubeavers.com/news/2026/11/28/mens-ice-hockey-tommies-stun-beavers-in-overtime.aspx"
+   },
+   {
     "title": "Tommies rally from two-goal deficit to defeat Beavers Wednesday",
     "source": "Bemidji State Athletics",
     "date": "2026-11-25",
@@ -292,12 +298,6 @@
     "source": "Bemidji State Athletics",
     "date": "2026-11-13",
     "url": "https://bsubeavers.com/news/2026/11/13/mens-ice-hockey-beavers-renew-52-year-rivalry-by-hosting-rv-mavericks-this-weekend.aspx"
-   },
-   {
-    "title": "Beavers fall to (RV) Mavericks in series opener Friday",
-    "source": "Bemidji State Athletics",
-    "date": "2026-11-13",
-    "url": "https://bsubeavers.com/news/2026/11/13/mens-ice-hockey-beavers-fall-to-rv-mavericks-in-series-opener-friday.aspx"
    }
   ],
   "BENT": [
@@ -452,6 +452,12 @@
   ],
   "BU": [
    {
+    "title": "No. 13 Terriers Rally for 3-2 Overtime Win to Split Weekend With No. 7/6 Denver",
+    "source": "Boston University Athletics",
+    "date": "2026-11-28",
+    "url": "https://goterriers.com/news/2026/11/28/mens-ice-hockey-no-13-terriers-rally-for-3-2-overtime-win-to-split-weekend-with-no-7-6-denver"
+   },
+   {
     "title": "No. 13 Terriers Edged by No. 7/6 Denver, 5-3",
     "source": "Boston University Athletics",
     "date": "2026-11-27",
@@ -492,15 +498,15 @@
     "source": "Boston University Athletics",
     "date": "2026-11-18",
     "url": "https://goterriers.com/news/2026/11/18/mens-ice-hockey-no-13-terriers-win-shootout-after-2-2-tie-with-no-8-7-quinnipiac"
-   },
-   {
-    "title": "No. 13 Terriers Set to Host No. 8/7 Quinnipiac on Wednesday",
-    "source": "Boston University Athletics",
-    "date": "2026-11-17",
-    "url": "https://goterriers.com/news/2026/11/17/mens-ice-hockey-no-13-terriers-set-to-host-no-8-7-quinnipiac-on-wednesday"
    }
   ],
   "CAN": [
+   {
+    "title": "Hockey Unable to Slow Down No. 1 Wisconsin",
+    "source": "Canisius Athletics",
+    "date": "2026-11-28",
+    "url": "https://gogriffs.com/news/2026/11/28/ice-hockey-hockey-unable-to-slow-down-no-1-wisconsin.aspx"
+   },
    {
     "title": "Hockey Travels to No. 1 Wisconsin for Final Non-Conference Games",
     "source": "Canisius Athletics",
@@ -542,15 +548,15 @@
     "source": "Canisius Athletics",
     "date": "2026-11-19",
     "url": "https://gogriffs.com/news/2026/11/19/ice-hockey-hockey-faces-rival-niagara-in-home-and-home-series.aspx"
-   },
-   {
-    "title": "Brunelle, Buteau Recognized with AHA Weekly Awards",
-    "source": "Canisius Athletics",
-    "date": "2026-11-17",
-    "url": "https://gogriffs.com/news/2026/11/17/ice-hockey-brunelle-buteau-recognized-with-aha-weekly-awards.aspx"
    }
   ],
   "CC": [
+   {
+    "title": "No. 18 Tigers Use Four Second-Period Goals to Dominate Alaska",
+    "source": "Colorado College Athletics",
+    "date": "2026-11-28",
+    "url": "https://cctigers.com/news/2026/11/28/mens-ice-hockey-no-18-tigers-dominate-alaska.aspx"
+   },
    {
     "title": "Alaska Edges No. 18 Tigers",
     "source": "Colorado College Athletics",
@@ -592,15 +598,15 @@
     "source": "Colorado College Athletics",
     "date": "2026-11-13",
     "url": "https://cctigers.com/news/2026/11/13/mens-ice-hockey-no-12-tigers-fall-to-no-6-western-michigan.aspx"
-   },
-   {
-    "title": "No. 12 Tigers Face No. 6 Western Michigan in Kalamazoo",
-    "source": "Colorado College Athletics",
-    "date": "2026-11-12",
-    "url": "https://cctigers.com/news/2026/11/12/mens-ice-hockey-no-12-tigers-face-no-6-western-michigan-in-kalamazoo.aspx"
    }
   ],
   "CLAR": [
+   {
+    "title": "Clarkson Slips to #17 Merrimack, 4-1",
+    "source": "Clarkson Athletics",
+    "date": "2026-11-28",
+    "url": "https://clarksonathletics.com/news/2026/11/28/mens-hockey-clarkson-slips-to-17-merrimack-4-1.aspx"
+   },
    {
     "title": "Van Steensel's Hat Trick Leads Clarkson Past RIT, 6-3",
     "source": "Clarkson Athletics",
@@ -642,12 +648,6 @@
     "source": "Clarkson Athletics",
     "date": "2026-11-07",
     "url": "https://clarksonathletics.com/news/2026/11/6/mens-hockey-clarkson-offense-opens-up-in-6-2-win-over-union.aspx"
-   },
-   {
-    "title": "Clarkson opens ECAC play against Union",
-    "source": "Clarkson Athletics",
-    "date": "2026-11-06",
-    "url": "https://clarksonathletics.com/news/2026/11/6/mens-hockey-clarkson-opens-ecac-play-against-union.aspx"
    }
   ],
   "COLG": [
@@ -852,6 +852,12 @@
   ],
   "DEN": [
    {
+    "title": "No. 7 Pioneers Fall 3-2 in OT at No. 13 Terriers",
+    "source": "Denver Athletics",
+    "date": "2026-11-28",
+    "url": "https://denverpioneers.com/news/2026/11/28/du-pioneers-hockey-boston-university-recap-2026-november-28"
+   },
+   {
     "title": "No. 7 Denver Scores Three in Third to Beat No. 13 Boston University",
     "source": "Denver Athletics",
     "date": "2026-11-27",
@@ -892,12 +898,6 @@
     "source": "Denver Athletics",
     "date": "2026-11-16",
     "url": "https://denverpioneers.com/news/2026/11/16/denver-pioneers-hockey-stays-ranked-at-no-3-in-national-polls"
-   },
-   {
-    "title": "Freshmen Shine in No. 3 Pioneers' 7-1 Win vs. Lindenwood",
-    "source": "Denver Athletics",
-    "date": "2026-11-14",
-    "url": "https://denverpioneers.com/news/2026/11/14/du-pioneers-hockey-lindenwood-recap-2026-november-14"
    }
   ],
   "FSU": [
@@ -1052,6 +1052,12 @@
   ],
   "LIN": [
    {
+    "title": "Men's Hockey Settles for Split at No. 4 North Dakota",
+    "source": "Lindenwood Athletics",
+    "date": "2026-11-28",
+    "url": "https://lindenwoodlions.com/news/2026/11/28/mens-hockey-settles-for-split-at-no-4-north-dakota.aspx"
+   },
+   {
     "title": "Men's Hockey Takes Down No. 4 North Dakota in Grand Forks",
     "source": "Lindenwood Athletics",
     "date": "2026-11-27",
@@ -1092,12 +1098,6 @@
     "source": "Lindenwood Athletics",
     "date": "2026-11-13",
     "url": "https://lindenwoodlions.com/news/2026/11/13/mens-hockey-big-third-period-pushes-no-3-denver-past-lindenwood-in-series-opener.aspx"
-   },
-   {
-    "title": "Men's Hockey Heads Back West to Face Off against No. 3 Denver",
-    "source": "Lindenwood Athletics",
-    "date": "2026-11-11",
-    "url": "https://lindenwoodlions.com/news/2026/11/12/mens-hockey-heads-back-west-to-face-off-against-no-3-denver.aspx"
    }
   ],
   "LIU": [
@@ -1202,6 +1202,12 @@
   ],
   "MASS": [
    {
+    "title": "Massachusetts Hockey Alumnus Lucas Mercuri Makes NHL Debut With Tampa Bay Lightning",
+    "source": "Massachusetts Athletics",
+    "date": "2026-11-28",
+    "url": "https://umassathletics.com/news/2026/11/28/massachusetts-hockey-alumnus-lucas-mercuri-makes-nhl-debut-with-tampa-bay-lightning"
+   },
+   {
     "title": "Massachusetts Hockey Falters At #11 Providence, 9-3",
     "source": "Massachusetts Athletics",
     "date": "2026-11-21",
@@ -1242,12 +1248,6 @@
     "source": "Massachusetts Athletics",
     "date": "2026-11-09",
     "url": "https://umassathletics.com/news/2026/11/9/umass-eskit-named-hockey-east-goaltender-of-the-week"
-   },
-   {
-    "title": "#19 Massachusetts Hockey Shut Out At Maine, 2-0",
-    "source": "Massachusetts Athletics",
-    "date": "2026-11-07",
-    "url": "https://umassathletics.com/news/2026/11/7/-19-massachusetts-hockey-shut-out-at-maine-2-0"
    }
   ],
   "ME": [
@@ -1302,6 +1302,12 @@
   ],
   "MIA": [
    {
+    "title": "No. 14 RedHawks Blank Skyhawks, 3-0",
+    "source": "Miami Athletics",
+    "date": "2026-11-28",
+    "url": "https://miamiredhawks.com/news/2026/11/28/hockey-no-14-redhawks-blank-skyhawks-3-0"
+   },
+   {
     "title": "No. 14 Miami Shuts Down Stonehill, 3-1",
     "source": "Miami Athletics",
     "date": "2026-11-27",
@@ -1342,15 +1348,15 @@
     "source": "Miami Athletics",
     "date": "2026-11-18",
     "url": "https://miamiredhawks.com/news/2026/11/18/hockey-no-18-miami-heads-to-no-12-cc-for-top-20-tilt"
-   },
-   {
-    "title": "No. 17 RedHawks Battle Past Omaha, 2-1",
-    "source": "Miami Athletics",
-    "date": "2026-11-14",
-    "url": "https://miamiredhawks.com/news/2026/11/14/hockey-no-17-redhawks-battle-past-omaha-2-1"
    }
   ],
   "MICH": [
+   {
+    "title": "Michigan Beats Ferris State to Stay Undefeated in Non-Conference Play",
+    "source": "Michigan Athletics",
+    "date": "2026-11-28",
+    "url": "https://mgoblue.com/news/2026/11/28/ice-hockey-michigan-beats-ferris-state-to-stay-undefeated-in-non-conference-play"
+   },
    {
     "title": "Michigan Skates Past Ferris State in Series Opener",
     "source": "Michigan Athletics",
@@ -1392,15 +1398,15 @@
     "source": "Michigan Athletics",
     "date": "2026-11-13",
     "url": "https://mgoblue.com/news/2026/11/13/ice-hockey-michigan-scores-early-often-in-series-opening-win-over-penn-state"
-   },
-   {
-    "title": "Michigan to Resume Play Against Penn State at Yost",
-    "source": "Michigan Athletics",
-    "date": "2026-11-11",
-    "url": "https://mgoblue.com/news/2026/11/11/ice-hockey-michigan-hockey-to-resume-play-against-penn-state-at-yost"
    }
   ],
   "MINN": [
+   {
+    "title": "Humphreys, Henricks Power 'U' to Road Win over Mavericks",
+    "source": "Minnesota Athletics",
+    "date": "2026-11-28",
+    "url": "https://gophersports.com/news/2026/11/28/mens-hockey-humphreys-henricks-power-u-to-road-win-over-mavericks"
+   },
    {
     "title": "Di Pasquo, Gophers Shut Down Mavericks, 3-0",
     "source": "Minnesota Athletics",
@@ -1442,15 +1448,15 @@
     "source": "Minnesota Athletics",
     "date": "2026-11-07",
     "url": "https://gophersports.com/news/2026/11/7/mens-hockey-u-blanked-by-no-1-badgers-saturday"
-   },
-   {
-    "title": "Gophers Play No. 1 Wisconsin to 1-1 Tie Thursday",
-    "source": "Minnesota Athletics",
-    "date": "2026-11-05",
-    "url": "https://gophersports.com/news/2026/11/5/mens-hockey-gophers-play-no-1-wisconsin-to-1-1-tie-thursday"
    }
   ],
   "MNST": [
+   {
+    "title": "Gophers Top Mavericks in Series Finale",
+    "source": "Minnesota State Athletics",
+    "date": "2026-11-28",
+    "url": "https://msumavericks.com/news/2026/11/28/mens-hockey-gophers-top-mavericks-in-series-finale.aspx"
+   },
    {
     "title": "Mavericks Fall in Road Contest Against Gophers",
     "source": "Minnesota State Athletics",
@@ -1492,15 +1498,15 @@
     "source": "Minnesota State Athletics",
     "date": "2026-11-16",
     "url": "https://msumavericks.com/news/2026/11/16/mens-hockey-hewson-and-kraft-earn-ccha-weekly-honors.aspx"
-   },
-   {
-    "title": "Quick Start Launches Mavericks Past Beavers",
-    "source": "Minnesota State Athletics",
-    "date": "2026-11-14",
-    "url": "https://msumavericks.com/news/2026/11/13/mens-hockey-quick-start-launches-mavericks-past-beavers.aspx"
    }
   ],
   "MRMK": [
+   {
+    "title": "Daneault Propels Men's Hockey To Win Over Clarkson In Adirondack Invitational",
+    "source": "Merrimack Athletics",
+    "date": "2026-11-28",
+    "url": "https://merrimackathletics.com/news/2026/11/28/mens-ice-hockey-daneault-propels-mens-hockey-to-win-over-clarkson-in-adirondack-invitational.aspx"
+   },
    {
     "title": "Men's Hockey Eases To Victory Over St. Lawrence In Adirondack Invitational",
     "source": "Merrimack Athletics",
@@ -1542,12 +1548,6 @@
     "source": "Merrimack Athletics",
     "date": "2026-11-13",
     "url": "https://merrimackathletics.com/news/2026/11/13/mens-ice-hockey-15-mens-hockey-falls-to-10-providence.aspx"
-   },
-   {
-    "title": "Hoskin's Four Points Helps No. 15 Men's Hockey Crush Crusaders",
-    "source": "Merrimack Athletics",
-    "date": "2026-11-07",
-    "url": "https://merrimackathletics.com/news/2026/11/6/mens-ice-hockey-hoskins-four-points-powers-mens-hockey-to-dominant-win.aspx"
    }
   ],
   "MRVL": [
@@ -1772,6 +1772,12 @@
   ],
   "NIA": [
    {
+    "title": "Hockey Stumbles Against Robert Morris",
+    "source": "Niagara Athletics",
+    "date": "2026-11-28",
+    "url": "https://purpleeagles.com/news/2026/11/28/mens-ice-hockey-hockey-stumbles-against-robert-morris.aspx"
+   },
+   {
     "title": "Hockey Battles Back for Another Overtime Win",
     "source": "Niagara Athletics",
     "date": "2026-11-27",
@@ -1812,12 +1818,6 @@
     "source": "Niagara Athletics",
     "date": "2026-11-12",
     "url": "https://purpleeagles.com/news/2026/11/12/mens-ice-hockey-mens-hockey-returns-home-to-face-holy-cross.aspx"
-   },
-   {
-    "title": "Lemieux Tabbed Atlantic Hockey Defenseman of the Week",
-    "source": "Niagara Athletics",
-    "date": "2026-11-02",
-    "url": "https://purpleeagles.com/news/2026/11/2/mens-ice-hockey-lemieux-tabbed-atlantic-hockey-defenseman-of-the-week.aspx"
    }
   ],
   "NMI": [
@@ -1872,6 +1872,12 @@
   ],
   "OMA": [
    {
+    "title": "Hyland's Overtime Heroics Lift Omaha Hockey to Fourth Straight Victory, Sweep of Yale",
+    "source": "Omaha Athletics",
+    "date": "2026-11-28",
+    "url": "https://omahamavs.com/news/2026/11/28/hylands-overtime-heroics-lift-omaha-hockey-to-fourth-straight-victory-sweep-of-yale"
+   },
+   {
     "title": "Omaha Hockey Extends Winning Streak to Three With Victory Over Yale",
     "source": "Omaha Athletics",
     "date": "2026-11-27",
@@ -1912,12 +1918,6 @@
     "source": "Omaha Athletics",
     "date": "2026-11-14",
     "url": "https://omahamavs.com/news/2026/11/14/omaha-hockey-splits-weekend-series-with-no-17-miami-ohio"
-   },
-   {
-    "title": "Omaha Hockey Tops No. 17 Miami (Ohio) in Series Opener",
-    "source": "Omaha Athletics",
-    "date": "2026-11-13",
-    "url": "https://omahamavs.com/news/2026/11/13/omaha-hockey-tops-no-17-miami-ohio-in-series-opener"
    }
   ],
   "OSU": [
@@ -2222,6 +2222,12 @@
   ],
   "RMU": [
    {
+    "title": "RMU Shuts Out Niagara 5-0, Secures Four of Six Points in Series",
+    "source": "Robert Morris Athletics",
+    "date": "2026-11-28",
+    "url": "https://rmucolonials.com/news/2026/11/28/mens-hockey-rmu-shuts-out-niagara-5-0-secures-four-of-six-points-in-series.aspx"
+   },
+   {
     "title": "Colonials Continue Point Streak with Overtime Loss to Niagara",
     "source": "Robert Morris Athletics",
     "date": "2026-11-27",
@@ -2262,15 +2268,15 @@
     "source": "Robert Morris Athletics",
     "date": "2026-11-16",
     "url": "https://rmucolonials.com/news/2026/11/16/athletics-qintel-becomes-rmus-first-jersey-patch-sponsor-for-mens-and-womens-hockey.aspx"
-   },
-   {
-    "title": "Schenkel Named AHA Goaltender of the Week",
-    "source": "Robert Morris Athletics",
-    "date": "2026-11-10",
-    "url": "https://rmucolonials.com/news/2026/11/10/mens-hockey-schenkel-named-aha-goaltender-of-the-week.aspx"
    }
   ],
   "RPI": [
+   {
+    "title": "Men\u2019s Hockey Concludes Home-and-Home with #15 Army",
+    "source": "Rensselaer Athletics",
+    "date": "2026-11-28",
+    "url": "https://rpiathletics.com/news/2026/11/28/mens-hockey-mens-hockey-concludes-home-and-home-with-15-army.aspx"
+   },
    {
     "title": "Engineers Unable to Maintain Quick Start Against #15 Army",
     "source": "Rensselaer Athletics",
@@ -2312,15 +2318,15 @@
     "source": "Rensselaer Athletics",
     "date": "2026-10-31",
     "url": "https://rpiathletics.com/news/2026/10/31/mens-hockey-finishes-weekend-versus-union.aspx"
-   },
-   {
-    "title": "Men\u2019s Hockey Unable to Overcome Early Hole Against Union",
-    "source": "Rensselaer Athletics",
-    "date": "2026-10-30",
-    "url": "https://rpiathletics.com/news/2026/10/30/mens-hockey-unable-to-overcome-early-hole-against-union.aspx"
    }
   ],
   "SCSU": [
+   {
+    "title": "Shostak Backstops St. Cloud State Men\u2019s Hockey to 2-1 Road Win over No. 19 Vermont",
+    "source": "St. Cloud State Athletics",
+    "date": "2026-11-28",
+    "url": "https://scsuhuskies.com/news/2026/11/28/mens-hockey-shostak-backstops-st-cloud-state-mens-hockey-to-2-1-road-win-over-no-19-vermont"
+   },
    {
     "title": "Vermont Upends St. Cloud State Men\u2019s Hockey in OT",
     "source": "St. Cloud State Athletics",
@@ -2362,12 +2368,6 @@
     "source": "St. Cloud State Athletics",
     "date": "2026-11-15",
     "url": "https://scsuhuskies.com/news/2026/11/15/mens-hockey-st-cloud-state-mens-hockey-drops-series-finale-swept-by-no-7-minnesota-duluth"
-   },
-   {
-    "title": "St. Cloud State Men\u2019s Hockey Falls to No. 7 Minnesota Duluth",
-    "source": "St. Cloud State Athletics",
-    "date": "2026-11-14",
-    "url": "https://scsuhuskies.com/news/2026/11/14/mens-hockey-st-cloud-state-mens-hockey-falls-to-no-7-minnesota-duluth"
    }
   ],
   "SHU": [
@@ -2472,6 +2472,12 @@
   ],
   "STMN": [
    {
+    "title": "More late-game fireworks from men\u2019s hockey in comeback win to sweep Bemidji State",
+    "source": "St. Thomas Athletics",
+    "date": "2026-11-28",
+    "url": "https://tommiesports.com/news/2026/11/28/mens-hockey-more-late-game-fireworks-from-mens-hockey-in-comeback-win-to-sweep-bemidji-state"
+   },
+   {
     "title": "Third-period comeback fuels men\u2019s hockey in 4-2 win at Bemidji State",
     "source": "St. Thomas Athletics",
     "date": "2026-11-25",
@@ -2512,15 +2518,15 @@
     "source": "St. Thomas Athletics",
     "date": "2026-11-14",
     "url": "https://tommiesports.com/news/2026/11/14/mens-hockey-van-vliet-scores-ninth-and-10th-goals-of-season"
-   },
-   {
-    "title": "Men\u2019s hockey suffers setback in NCHC home opener",
-    "source": "St. Thomas Athletics",
-    "date": "2026-11-13",
-    "url": "https://tommiesports.com/news/2026/11/13/mens-hockey-mens-hockey-suffers-setback-in-nchc-home-opener"
    }
   ],
   "STO": [
+   {
+    "title": "Men's Hockey Concludes Series Against No. 14 Miami",
+    "source": "Stonehill Athletics",
+    "date": "2026-11-28",
+    "url": "https://stonehillskyhawks.com/news/2026/11/28/mens-ice-hockey-mens-hockey-concludes-series-against-no-14-miami.aspx"
+   },
    {
     "title": "Skyhawks Battle No. 14 Miami in Friday Night Matchup",
     "source": "Stonehill Athletics",
@@ -2562,15 +2568,15 @@
     "source": "Stonehill Athletics",
     "date": "2026-11-06",
     "url": "https://stonehillskyhawks.com/news/2026/11/6/mens-ice-hockey-lepper-named-ncaa-division-i-independent-co-defensive-player-of-the-month.aspx"
-   },
-   {
-    "title": "Men's Hockey Comes Up Short Against Princeton",
-    "source": "Stonehill Athletics",
-    "date": "2026-11-01",
-    "url": "https://stonehillskyhawks.com/news/2026/10/31/mens-ice-hockey-mens-hockey-comes-up-short-against-princeton.aspx"
    }
   ],
   "UAA": [
+   {
+    "title": "Shtrom scores hat trick at ASU",
+    "source": "Alaska Anchorage Athletics",
+    "date": "2026-11-28",
+    "url": "https://goseawolves.com/news/2026/11/28/mens-ice-hockey-shtrom-scores-hat-trick-at-asu.aspx"
+   },
    {
     "title": "Hockey falls in overtime in Arizona",
     "source": "Alaska Anchorage Athletics",
@@ -2612,15 +2618,15 @@
     "source": "Alaska Anchorage Athletics",
     "date": "2026-11-16",
     "url": "https://goseawolves.com/news/2026/11/16/mens-ice-hockey-credit-union-1-commits-1-5-million-to-uaas-community-ice-complex.aspx"
-   },
-   {
-    "title": "Hockey drops heartbreaker to No. 19 Gophers",
-    "source": "Alaska Anchorage Athletics",
-    "date": "2026-11-14",
-    "url": "https://goseawolves.com/news/2026/11/14/mens-ice-hockey-hockey-drops-heartbreaker-to-no-19-gophers.aspx"
    }
   ],
   "UAF": [
+   {
+    "title": "Nanooks Fall to No. 18/18 Colorado College in Series Finale",
+    "source": "University of Alaska Fairbanks Athletics",
+    "date": "2026-11-28",
+    "url": "https://alaskananooks.com/news/2026/11/28/mens-ice-hockey-nanooks-fall-to-no-18-18-colorado-college-in-series-finale.aspx"
+   },
    {
     "title": "Nanooks Knock Off No. 18/18 Colorado College 2-1",
     "source": "University of Alaska Fairbanks Athletics",
@@ -2662,12 +2668,6 @@
     "source": "Alaska Fairbanks Athletics",
     "date": "2026-11-06",
     "url": "https://alaskananooks.com/news/2026/11/6/mens-ice-hockey-tyler-shea-named-october-independent-goalie-of-the-month.aspx"
-   },
-   {
-    "title": "Nanooks Hockey Earns 2-1 Win Over Stonehill Behind Goals from Rickey and Ushio",
-    "source": "Alaska Fairbanks Athletics",
-    "date": "2026-11-06",
-    "url": "https://alaskananooks.com/news/2026/11/6/mens-ice-hockey-nanooks-hockey-earns-2-1-win-over-stonehill-behind-goals-from-rickey-and-ushio.aspx"
    }
   ],
   "UMD": [
@@ -2772,6 +2772,12 @@
   ],
   "UND": [
    {
+    "title": "No. 4 UND responds with 7-0 trouncing over Lindenwood",
+    "source": "North Dakota Athletics",
+    "date": "2026-11-28",
+    "url": "https://fightinghawks.com/news/2026/11/28/mens-hockey-no-4-und-responds-with-7-0-trouncing-over-lindenwood.aspx"
+   },
+   {
     "title": "NOTES: No. 4 UND looks to rebound in Saturday's finale against Lindenwood",
     "source": "North Dakota Athletics",
     "date": "2026-11-28",
@@ -2812,12 +2818,6 @@
     "source": "North Dakota Athletics",
     "date": "2026-11-20",
     "url": "https://fightinghawks.com/news/2026/11/20/mens-hockey-hawk-ey-talk-with-virg-foss-coming-into-focus.aspx"
-   },
-   {
-    "title": "Big third period leads No. 7/6 North Dakota past St. Cloud State, 5-3",
-    "source": "North Dakota Athletics",
-    "date": "2026-11-20",
-    "url": "https://fightinghawks.com/news/2026/11/20/mens-hockey-big-third-period-leads-no-7-6-north-dakota-past-st-cloud-state-5-3.aspx"
    }
   ],
   "UNH": [
@@ -2922,6 +2922,12 @@
   ],
   "UVM": [
    {
+    "title": "Shostak\u2019s 37 Saves Help St. Cloud State Upset #19 Vermont Saturday",
+    "source": "Vermont Athletics",
+    "date": "2026-11-28",
+    "url": "https://uvmathletics.com/news/2026/11/28/mens-ice-hockey-shostaks-37-saves-help-st-cloud-state-upset-19-vermont-saturday.aspx"
+   },
+   {
     "title": "Garvey Overtime Winner Lifts #19 Vermont Past St. Cloud State Friday",
     "source": "Vermont Athletics",
     "date": "2026-11-27",
@@ -2962,15 +2968,15 @@
     "source": "Vermont Athletics",
     "date": "2026-11-13",
     "url": "https://uvmathletics.com/news/2026/11/13/mens-ice-hockey-oster-picks-up-first-career-shutout-as-20-18-vermont-tops-maine-in-shootout.aspx"
-   },
-   {
-    "title": "#20/18 Vermont Hosts Maine in Hockey East Weekend Packed with Promotions",
-    "source": "Vermont Athletics",
-    "date": "2026-11-12",
-    "url": "https://uvmathletics.com/news/2026/11/12/mens-ice-hockey-20-18-vermont-hosts-maine-in-hockey-east-weekend-packed-with-promotions.aspx"
    }
   ],
   "WIS": [
+   {
+    "title": "No. 1 Wisconsin skates past Canisius at the Kohl Center",
+    "source": "Wisconsin Athletics",
+    "date": "2026-11-28",
+    "url": "https://uwbadgers.com/news/2026/11/28/mens-hockey-no-1-wisconsin-cruises-to-7-2-win"
+   },
    {
     "title": "Quick Six: No. 1 Wisconsin wraps homestand with Saturday-Sunday Canisius series",
     "source": "Wisconsin Athletics",
@@ -3012,12 +3018,6 @@
     "source": "Wisconsin Athletics",
     "date": "2026-11-14",
     "url": "https://uwbadgers.com/news/2026/11/14/mens-hockey-no-1-wisconsin-falls-to-ohio-state"
-   },
-   {
-    "title": "No. 1 Wisconsin continues roll, beats Buckeyes, 5-2 November 13, 2026 / MHOCKEY",
-    "source": "Wisconsin Athletics",
-    "date": "2026-11-13",
-    "url": "https://uwbadgers.com/news/2026/11/13/mens-hockey-no-1-wisconsin-powers-over-the-buckeyes-5-2"
    }
   ],
   "WMU": [
@@ -3072,6 +3072,12 @@
   ],
   "YALE": [
    {
+    "title": "Berger Scores Twice as Yale Falls to Omaha in Overtime",
+    "source": "Yale Athletics",
+    "date": "2026-11-28",
+    "url": "https://yalebulldogs.com/news/2026/11/28/mens-ice-hockey-berger-scores-twice-as-yale-falls-to-omaha-in-overtime.aspx"
+   },
+   {
     "title": "Stark Makes Career-High 52 Saves in Loss at Omaha",
     "source": "Yale Athletics",
     "date": "2026-11-27",
@@ -3112,15 +3118,9 @@
     "source": "Yale Athletics",
     "date": "2026-11-08",
     "url": "https://yalebulldogs.com/news/2026/11/8/mens-ice-hockey-o-donnell-delivers-in-overtime-as-bulldogs-beat-harvard.aspx"
-   },
-   {
-    "title": "Bulldogs Fall Late at No. 12 Dartmouth, 3-2",
-    "source": "Yale Athletics",
-    "date": "2026-11-06",
-    "url": "https://yalebulldogs.com/news/2026/11/6/mens-ice-hockey-bulldogs-take-no-12-dartmouth-down-to-the-wire.aspx"
    }
   ]
  },
- "updated": "2026-11-29T02:02:57Z",
+ "updated": "2026-11-29T10:01:25Z",
  "version": 1
 }
