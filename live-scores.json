@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T00:25:16Z",
+ "updated": "2026-11-29T00:36:08Z",
  "source": "ESPN site API scoreboard (site.api.espn.com/apis/site/v2/sports/hockey/mens-college-hockey/scoreboard), score/state/clock source; boxlink + venue + start time from the USCHO Division I men's scoreboard embed (uscho.com/scoreboard/division-i-men/20262027; ESPN event date as start-time fallback - ESPN rounds one pre-game time: ASU@UMD 8:00 PM EST vs true 7:07 PM CT, verified 2026-11-20); exhibitions excluded; ESPN-only games (no USCHO counterpart) emitted with a null boxlink; live rows carry the ESPN game clock (clockSrc espn) when ESPN carries one, else the latest verified game clock from CHN's per-game live box (clockSrc chn-livebox) when one verifies, else period only; rebuilt from the live ESPN feed each run",
  "games": [
   {
@@ -372,7 +372,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/denver-vs-boston-university/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-390",
@@ -384,7 +384,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "6:30"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -415,7 +415,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/niagara-vs-robert-morris/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-391",
@@ -427,7 +427,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "8:29"
+    "displayClock": "1:08"
    },
    "competitions": [
     {
@@ -451,14 +451,14 @@
         "displayName": "Canisius Golden Griffins",
         "abbreviation": "CAN"
        },
-       "score": "0"
+       "score": "1"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/canisius-vs-wisconsin/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-392",
@@ -511,7 +511,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "10:00"
+    "displayClock": "3:44"
    },
    "competitions": [
     {
@@ -542,7 +542,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/bemidji-state-vs-st-thomas/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-396",
@@ -554,7 +554,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "7:20"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -585,7 +585,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/ferris-state-vs-michigan/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-401",
@@ -597,7 +597,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "3:03"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -621,14 +621,14 @@
         "displayName": "Miami (OH) RedHawks",
         "abbreviation": "M-OH"
        },
-       "score": "0"
+       "score": "1"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/miami-vs-stonehill/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-402",
@@ -640,7 +640,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "10:03"
+    "displayClock": "4:44"
    },
    "competitions": [
     {
@@ -671,7 +671,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/alaska-anchorage-vs-arizona-state/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-403",
@@ -683,7 +683,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "6:29"
+    "displayClock": "0:00"
    },
    "competitions": [
     {
@@ -714,7 +714,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/st-cloud-state-vs-vermont/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-404",
@@ -726,7 +726,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "12:52"
+    "displayClock": "10:48"
    },
    "competitions": [
     {
@@ -750,14 +750,14 @@
         "displayName": "Yale Bulldogs",
         "abbreviation": "YALE"
        },
-       "score": "1"
+       "score": "2"
       }
      ]
     }
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/yale-vs-omaha/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-394",
@@ -769,7 +769,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "10:17"
+    "displayClock": "5:23"
    },
    "competitions": [
     {
@@ -800,7 +800,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/minnesota-vs-minnesota-state/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-400",
@@ -812,7 +812,7 @@
      "state": "in"
     },
     "period": 1,
-    "displayClock": "9:30"
+    "displayClock": "5:31"
    },
    "competitions": [
     {
@@ -827,7 +827,7 @@
         "displayName": "North Dakota Fighting Hawks",
         "abbreviation": "UND"
        },
-       "score": "0"
+       "score": "1"
       },
       {
        "homeAway": "away",
@@ -843,7 +843,7 @@
    ],
    "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/lindenwood-vs-north-dakota/",
    "clockSrc": "espn",
-   "clockAt": "2026-11-29T00:25:16Z"
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-947",
@@ -852,9 +852,10 @@
    "date": "2026-11-29T00:30:00Z",
    "status": {
     "type": {
-     "state": "pre"
+     "state": "in"
     },
-    "period": 0
+    "period": 1,
+    "displayClock": "17:46"
    },
    "competitions": [
     {
@@ -869,7 +870,7 @@
         "displayName": "Clarkson Golden Knights",
         "abbreviation": "CLAR"
        },
-       "score": null
+       "score": "0"
       },
       {
        "homeAway": "away",
@@ -878,12 +879,14 @@
         "displayName": "Merrimack Warriors",
         "abbreviation": "MRMK"
        },
-       "score": null
+       "score": "0"
       }
      ]
     }
    ],
-   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/"
+   "boxlink": "https://www.uscho.com/gameday/division-i-men/2026-2027/2026-11-28/merrimack-vs-clarkson/",
+   "clockSrc": "espn",
+   "clockAt": "2026-11-29T00:36:08Z"
   },
   {
    "id": "uscho-405",
