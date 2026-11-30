@@ -1,145 +1,145 @@
 {
-    "date": "Nov 23, 2026",
+    "date": "Nov 30, 2026",
     "ranks": [
         {
             "rank": 1,
             "key": "WIS",
-            "fpv": 26,
-            "pollRec": "10-1-1",
-            "pts": 967
+            "fpv": 31,
+            "pollRec": "12-1-1",
+            "pts": 975
         },
         {
             "rank": 2,
             "key": "MICH",
-            "fpv": 20,
-            "pollRec": "11-2-0",
-            "pts": 965
+            "fpv": 14,
+            "pollRec": "13-2-0",
+            "pts": 959
         },
         {
             "rank": 3,
-            "key": "UMD",
-            "pollRec": "11-3-2",
-            "pts": 835
+            "key": "PROV",
+            "fpv": 1,
+            "pollRec": "12-2-0",
+            "pts": 798
         },
         {
             "rank": 4,
-            "key": "UND",
-            "pollRec": "9-3-1",
-            "pts": 766
+            "key": "DART",
+            "fpv": 3,
+            "pollRec": "7-0-1",
+            "pts": 797
         },
         {
             "rank": 5,
-            "key": "DART",
-            "fpv": 3,
-            "pollRec": "6-0-0",
-            "pts": 746
+            "key": "UMD",
+            "pollRec": "12-4-2",
+            "pts": 768
         },
         {
             "rank": 6,
             "key": "AUG",
             "fpv": 1,
             "pollRec": "11-0-3",
-            "pts": 699
+            "pts": 757
         },
         {
             "rank": 7,
             "key": "DEN",
-            "pollRec": "9-3-2",
-            "pts": 693
+            "pollRec": "10-4-2",
+            "pts": 706
         },
         {
             "rank": 8,
-            "key": "QUIN",
-            "pollRec": "9-3-1",
-            "pts": 658
+            "key": "UND",
+            "pollRec": "10-4-1",
+            "pts": 656
         },
         {
             "rank": 9,
-            "key": "PROV",
-            "pollRec": "10-2-0",
-            "pts": 655
+            "key": "MSU",
+            "pollRec": "7-4-1",
+            "pts": 621
         },
         {
             "rank": 10,
-            "key": "MSU",
-            "pollRec": "7-4-1",
-            "pts": 634
+            "key": "WMU",
+            "pollRec": "8-4-1",
+            "pts": 529
         },
         {
             "rank": 11,
-            "key": "WMU",
-            "pollRec": "8-4-1",
-            "pts": 525
+            "key": "QUIN",
+            "pollRec": "9-4-1",
+            "pts": 515
         },
         {
             "rank": 12,
             "key": "MTU",
             "pollRec": "9-3-2",
-            "pts": 410
+            "pts": 400
         },
         {
             "rank": 13,
-            "key": "BU",
-            "pollRec": "8-5-1",
-            "pts": 377
+            "key": "MIA",
+            "pollRec": "12-4-0",
+            "pts": 393
         },
         {
             "rank": 14,
-            "key": "MIA",
-            "pollRec": "10-4-0",
-            "pts": 333
+            "key": "BU",
+            "pollRec": "9-6-1",
+            "pts": 364
         },
         {
             "rank": 15,
             "key": "ARMY",
-            "pollRec": "8-2-0",
-            "pts": 262
+            "pollRec": "10-2-0",
+            "pts": 337
         },
         {
             "rank": 16,
             "key": "NE",
-            "pollRec": "7-3-0",
-            "pts": 241
+            "pollRec": "8-3-1",
+            "pts": 292
         },
         {
             "rank": 17,
             "key": "MRMK",
-            "pollRec": "7-4-2",
-            "pts": 207
+            "pollRec": "9-4-2",
+            "pts": 233
         },
         {
             "rank": 18,
-            "key": "CC",
-            "pollRec": "7-6-1",
-            "pts": 194
+            "key": "OMA",
+            "pollRec": "8-5-1",
+            "pts": 100
         },
         {
             "rank": 19,
-            "key": "UVM",
-            "pollRec": "7-4-2",
-            "pts": 101
+            "key": "MINN",
+            "pollRec": "7-4-3",
+            "pts": 86
         },
         {
             "rank": 20,
-            "key": "BC",
-            "pollRec": "6-5-2",
-            "pts": 57
+            "key": "UVM",
+            "pollRec": "8-5-2",
+            "pts": 71
         }
     ],
     "receivingVotes": [
-        "MINN",
-        "OMA",
-        "ND",
+        "CC",
+        "BC",
         "UNNY",
-        "HAR",
-        "YALE",
-        "ME",
         "BENT",
+        "YALE",
+        "HAR",
+        "STMN",
         "COR",
-        "NIA"
+        "UNH"
     ],
     "source": "USCHO Men's Poll",
-    "updated": "2026-11-23",
+    "updated": "2026-11-30",
     "version": 1,
-    "week": "Week 9"
+    "week": "Week 10"
 }
