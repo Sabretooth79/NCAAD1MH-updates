@@ -1972,7 +1972,7 @@
   ],
   "PRIN": [
    {
-    "title": "Men's Hockey Shuts Out No. 7/8 Qunnipiac, 2-0",
+    "title": "Men's Hockey Shuts Out No. 7/8 Quinnipiac, 2-0",
     "source": "Princeton Athletics",
     "date": "2026-11-29",
     "url": "https://goprincetontigers.com/news/2026/11/29/mens-ice-hockey-mens-hockey-shuts-out-no-7-8-qunnipiac-2-0"
@@ -2972,6 +2972,12 @@
   ],
   "WIS": [
    {
+    "title": "No. 1 Wisconsin sweeps Canisius",
+    "source": "Wisconsin Athletics",
+    "date": "2026-11-29",
+    "url": "https://uwbadgers.com/news/2026/11/29/mens-hockey-no-1-wisconsin-sweeps-canisius"
+   },
+   {
     "title": "No. 1 Wisconsin skates past Canisius at the Kohl Center",
     "source": "Wisconsin Athletics",
     "date": "2026-11-28",
@@ -3012,12 +3018,6 @@
     "source": "Wisconsin Athletics",
     "date": "2026-11-15",
     "url": "https://uwbadgers.com/news/2026/11/15/mens-hockey-wisconsin-hockey-hour-live-on-tuesday-at-buck-honeys-in-waunakee"
-   },
-   {
-    "title": "No. 1 Wisconsin falls to Ohio State November 14, 2026 / MHOCKEY",
-    "source": "Wisconsin Athletics",
-    "date": "2026-11-14",
-    "url": "https://uwbadgers.com/news/2026/11/14/mens-hockey-no-1-wisconsin-falls-to-ohio-state"
    }
   ],
   "WMU": [
@@ -3121,6 +3121,6 @@
    }
   ]
  },
- "updated": "2026-11-30T01:59:55Z",
+ "updated": "2026-11-30T05:58:51Z",
  "version": 1
 }
