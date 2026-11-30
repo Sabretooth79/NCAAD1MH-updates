@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T07:32:32Z",
+ "updated": "2026-11-29T23:32:33Z",
  "source": "USCHO Division I men's scoreboard (uscho.com/scoreboard/division-i-men/20262027), full-season embedded data (primary); ESPN scoreboard fallback for finals USCHO's embed omits entirely; exhibitions excluded; rebuilt from the live sources each run",
  "finals": [
   {
@@ -3158,6 +3158,86 @@
         "abbreviation": "PROV"
        },
        "score": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uscho-406",
+   "league": "Mens College Hockey",
+   "sport": "ice_hockey",
+   "date": "2026-11-29T23:00:00Z",
+   "status": {
+    "type": {
+     "state": "post"
+    },
+    "displayClock": "0:00",
+    "period": 3
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Bentley Arena"
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "2060",
+        "displayName": "Bentley Falcons",
+        "abbreviation": "BENT"
+       },
+       "score": "5"
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "110133",
+        "displayName": "Long Island Sharks",
+        "abbreviation": "LIU"
+       },
+       "score": "2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uscho-408",
+   "league": "Mens College Hockey",
+   "sport": "ice_hockey",
+   "date": "2026-11-29T23:00:00Z",
+   "status": {
+    "type": {
+     "state": "post"
+    },
+    "displayClock": "0:00",
+    "period": 4
+   },
+   "competitions": [
+    {
+     "venue": {
+      "fullName": "Thompson Arena"
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "159",
+        "displayName": "Dartmouth Big Green",
+        "abbreviation": "DART"
+       },
+       "score": "2"
+      },
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "111",
+        "displayName": "Northeastern Huskies",
+        "abbreviation": "NE"
+       },
+       "score": "2"
       }
      ]
     }
