@@ -2,6 +2,12 @@
  "news": {
   "AF": [
    {
+    "title": "Jack Solomon Named AHA Goaltender of the Week",
+    "source": "Air Force Athletics",
+    "date": "2026-12-01",
+    "url": "https://goairforcefalcons.com/news/2026/12/1/mens-ice-hockey-jack-solomon-named-aha-goaltender-of-the-week"
+   },
+   {
     "title": "Solomon stops 34 in 4-1 win over Holy Cross",
     "source": "Air Force Athletics",
     "date": "2026-11-28",
@@ -42,12 +48,6 @@
     "source": "Air Force Athletics",
     "date": "2026-11-13",
     "url": "https://goairforcefalcons.com/news/2026/11/13/mens-ice-hockey-air-force-falls-to-bentley-3-0-in-series-finale"
-   },
-   {
-    "title": "Sajevic\u2019s overtime winner gives Air Force 4-3 win over Bentley",
-    "source": "Air Force Athletics",
-    "date": "2026-11-12",
-    "url": "https://goairforcefalcons.com/news/2026/11/12/mens-ice-hockey-sajevics-overtime-winner-gives-air-force-4-3-win-over-bentley"
    }
   ],
   "ARMY": [
@@ -352,6 +352,12 @@
   ],
   "BGSU": [
    {
+    "title": "BG Falcon Hockey Resumes CCHA Play With Weekend Destination In Mankato",
+    "source": "Bowling Green Athletics",
+    "date": "2026-12-01",
+    "url": "https://bgsufalcons.com/news/2026/12/1/ice-hockey-bg-falcon-hockey-resumes-ccha-play-with-weekend-destination-in-mankato"
+   },
+   {
     "title": "Sloan, Caetano Named BGSU Athletes Of The Week",
     "source": "Bowling Green Athletics",
     "date": "2026-11-30",
@@ -392,12 +398,6 @@
     "source": "Bowling Green Athletics",
     "date": "2026-11-20",
     "url": "https://bgsufalcons.com/news/2026/11/20/bulans"
-   },
-   {
-    "title": "Brandon Whynott Earns \u201cA\u201d For Remainder Of Season",
-    "source": "Bowling Green Athletics",
-    "date": "2026-11-18",
-    "url": "https://bgsufalcons.com/news/2026/11/18/ice-hockey-brandon-whynott-earns-a-for-remainder-of-season"
    }
   ],
   "BRWN": [
@@ -552,6 +552,12 @@
   ],
   "CC": [
    {
+    "title": "Blais-Savoie Named NCHC Defenseman of the Week",
+    "source": "Colorado College Athletics",
+    "date": "2026-12-01",
+    "url": "https://cctigers.com/news/2026/12/1/mens-ice-hockey-blais-savoie-named-nchc-defenseman-of-the-week.aspx"
+   },
+   {
     "title": "No. 18 Tigers Use Four Second-Period Goals to Dominate Alaska",
     "source": "Colorado College Athletics",
     "date": "2026-11-28",
@@ -592,12 +598,6 @@
     "source": "Colorado College Athletics",
     "date": "2026-11-14",
     "url": "https://cctigers.com/news/2026/11/14/mens-ice-hockey-no-12-tigers-fall-late-in-overtime-to-no-6-wmu.aspx"
-   },
-   {
-    "title": "No. 12 Tigers Fall to No. 6 Western Michigan",
-    "source": "Colorado College Athletics",
-    "date": "2026-11-13",
-    "url": "https://cctigers.com/news/2026/11/13/mens-ice-hockey-no-12-tigers-fall-to-no-6-western-michigan.aspx"
    }
   ],
   "CLAR": [
@@ -1002,6 +1002,12 @@
   ],
   "HC": [
    {
+    "title": "Lounsbury named Atlantic Hockey Rookie of the Week",
+    "source": "Holy Cross Athletics",
+    "date": "2026-12-01",
+    "url": "https://goholycross.com/news/2026/12/1/mens-ice-hockey-lounsbury-named-atlantic-hockey-rookie-of-the-week.aspx"
+   },
+   {
     "title": "Men\u2019s ice hockey splits series with Air Force",
     "source": "Holy Cross Athletics",
     "date": "2026-11-28",
@@ -1042,12 +1048,6 @@
     "source": "Holy Cross Athletics",
     "date": "2026-11-14",
     "url": "https://goholycross.com/news/2026/11/13/mens-ice-hockey-mens-ice-hockey-mounts-comeback-against-niagara.aspx"
-   },
-   {
-    "title": "Men\u2019s ice hockey to travel to Niagara for two-game set",
-    "source": "Holy Cross Athletics",
-    "date": "2026-11-12",
-    "url": "https://goholycross.com/news/2026/11/12/mens-ice-hockey-mens-ice-hockey-to-travel-to-niagara-for-two-game-set.aspx"
    }
   ],
   "LIN": [
@@ -1402,6 +1402,12 @@
   ],
   "MINN": [
    {
+    "title": "Di Pasquo's Shutout Secures B1G Star of the Week Honor",
+    "source": "Minnesota Athletics",
+    "date": "2026-12-01",
+    "url": "https://gophersports.com/news/2026/12/1/mens-hockey-di-pasquos-shutout-secures-b1g-star-of-the-week-honor"
+   },
+   {
     "title": "Four Gophers Named to Team USA Preliminary Roster",
     "source": "Minnesota Athletics",
     "date": "2026-11-30",
@@ -1442,12 +1448,6 @@
     "source": "Minnesota Athletics",
     "date": "2026-11-13",
     "url": "https://gophersports.com/news/2026/11/13/mens-hockey-five-points-from-ziemer-fuels-u-past-seawolves-7-3"
-   },
-   {
-    "title": "Gophers, Seawolves Set for Nonconference Series Nov. 13-14 For the first time in more than a decade, the Minnesota men's hockey team welcomes the Seawolves of Alaska Anchorage to 3M Arena at Mariucci for a nonconference series Nov. 13-14. Read Story",
-    "source": "Minnesota Athletics",
-    "date": "2026-11-12",
-    "url": "https://gophersports.com/news/2026/11/12/mens-hockey-gophers-seawolves-set-for-nonconference-series-nov-13-14"
    }
   ],
   "MNST": [
@@ -1628,6 +1628,12 @@
   ],
   "MTU": [
    {
+    "title": "Teddy Bear Toss at Saturday Hockey",
+    "source": "Michigan Tech Athletics",
+    "date": "2026-12-01",
+    "url": "https://michigantechhuskies.com/news/2026/12/1/mens-ice-hockey-teddy-bear-toss-at-saturday-hockey.aspx"
+   },
+   {
     "title": "Tech Hockey | Bill Muckalt Press Conference | 11.24.26",
     "source": "Michigan Tech Athletics",
     "date": "2026-11-24",
@@ -1668,12 +1674,6 @@
     "source": "Michigan Tech Athletics",
     "date": "2026-11-17",
     "url": "https://michigantechhuskies.com/news/2026/11/17/mens-ice-hockey-tech-hockey-bill-muckalt-press-conference-11-17-26.aspx"
-   },
-   {
-    "title": "Tech Hockey | Tristan Delisle LSSU Postgame | 11.14.26",
-    "source": "Michigan Tech Athletics",
-    "date": "2026-11-14",
-    "url": "https://michigantechhuskies.com/news/2026/11/14/mens-ice-hockey-tech-hockey-tristan-delisle-lssu-postgame-11-13-26.aspx"
    }
   ],
   "ND": [
@@ -1778,6 +1778,12 @@
   ],
   "NIA": [
    {
+    "title": "Roloson Tabbed AHA Defenseman of the Week",
+    "source": "Niagara Athletics",
+    "date": "2026-12-01",
+    "url": "https://purpleeagles.com/news/2026/12/1/mens-ice-hockey-roloson-tabbed-aha-defenseman-of-the-week.aspx"
+   },
+   {
     "title": "Hockey Stumbles Against Robert Morris",
     "source": "Niagara Athletics",
     "date": "2026-11-28",
@@ -1818,12 +1824,6 @@
     "source": "Niagara Athletics",
     "date": "2026-11-13",
     "url": "https://purpleeagles.com/news/2026/11/13/mens-ice-hockey-hockey-falls-after-early-lead-against-holy-cross.aspx"
-   },
-   {
-    "title": "Men's Hockey Returns Home to Face Holy Cross",
-    "source": "Niagara Athletics",
-    "date": "2026-11-12",
-    "url": "https://purpleeagles.com/news/2026/11/12/mens-ice-hockey-mens-hockey-returns-home-to-face-holy-cross.aspx"
    }
   ],
   "NMI": [
@@ -1928,19 +1928,19 @@
   ],
   "OSU": [
    {
-    "title": "Buckeyes Fall at Union, 3-2",
+    "title": "View More About Buckeyes Fall at Union, 3-2",
     "source": "Ohio State Athletics",
     "date": "2026-11-28",
     "url": "https://ohiostatebuckeyes.com/news/2026/11/28/mens-ice-hockey-buckeyes-fall-at-union-3-2"
    },
    {
-    "title": "Buckeyes Shut Out Union, 4-0",
+    "title": "View More About Buckeyes Shut Out Union, 4-0",
     "source": "Ohio State Athletics",
     "date": "2026-11-27",
     "url": "https://ohiostatebuckeyes.com/news/2026/11/27/mens-ice-hockey-buckeyes-shut-out-union-4-0"
    },
    {
-    "title": "Buckeyes Set for Thanksgiving Weekend Series at Union",
+    "title": "View More About Buckeyes Set for Thanksgiving Weekend Series at Union",
     "source": "Ohio State Athletics",
     "date": "2026-11-25",
     "url": "https://ohiostatebuckeyes.com/news/2026/11/25/mens-ice-hockey-buckeyes-set-for-thanksgiving-weekend-series-at-union"
@@ -3127,6 +3127,6 @@
    }
   ]
  },
- "updated": "2026-12-01T14:01:22Z",
+ "updated": "2026-12-01T18:00:16Z",
  "version": 1
 }
