@@ -1,48 +1,8 @@
 {
  "version": 1,
- "updated": "2026-11-30T11:32:30Z",
+ "updated": "2026-12-01T07:32:34Z",
  "source": "USCHO Division I men's scoreboard (uscho.com/scoreboard/division-i-men/20262027), full-season embedded data (primary); ESPN scoreboard fallback for finals USCHO's embed omits entirely; exhibitions excluded; rebuilt from the live sources each run",
  "finals": [
-  {
-   "id": "uscho-365",
-   "league": "Mens College Hockey",
-   "sport": "ice_hockey",
-   "date": "2026-11-22T23:00:00Z",
-   "status": {
-    "type": {
-     "state": "post"
-    },
-    "displayClock": "0:00",
-    "period": 3
-   },
-   "competitions": [
-    {
-     "venue": {
-      "fullName": "Hobey Baker Rink"
-     },
-     "competitors": [
-      {
-       "homeAway": "home",
-       "team": {
-        "id": "163",
-        "displayName": "Princeton Tigers",
-        "abbreviation": "PRIN"
-       },
-       "score": "4"
-      },
-      {
-       "homeAway": "away",
-       "team": {
-        "id": "2005",
-        "displayName": "Air Force Falcons",
-        "abbreviation": "AFA"
-       },
-       "score": "0"
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "uscho-366",
    "league": "Mens College Hockey",
