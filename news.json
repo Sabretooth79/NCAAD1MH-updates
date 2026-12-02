@@ -402,6 +402,12 @@
   ],
   "BRWN": [
    {
+    "title": "Men\u2019s Hockey Drops 3-1 Decision to Sacred Heart",
+    "source": "Brown Athletics",
+    "date": "2026-12-01",
+    "url": "https://brownbears.com/news/2026/12/1/mens-ice-hockey-mens-hockey-drops-3-1-decision-to-sacred-heart"
+   },
+   {
     "title": "Men's Hockey Set to Face Sacred Heart on Tuesday Night",
     "source": "Brown Athletics",
     "date": "2026-11-30",
@@ -442,12 +448,6 @@
     "source": "Brown Athletics",
     "date": "2026-11-20",
     "url": "https://brownbears.com/news/2026/11/20/mens-ice-hockey-mens-hockey-falls-at-rpi-4-0"
-   },
-   {
-    "title": "Men's Hockey Set to Travel to RPI and Union This Weekend",
-    "source": "Brown Athletics",
-    "date": "2026-11-19",
-    "url": "https://brownbears.com/news/2026/11/19/mens-ice-hockey-mens-hockey-set-to-travel-to-rpi-and-union-this-weekend"
    }
   ],
   "BU": [
@@ -2378,6 +2378,12 @@
   ],
   "SHU": [
    {
+    "title": "Men\u2019s Ice Hockey Returns from Break with 3-1 Win at Brown",
+    "source": "Sacred Heart Athletics",
+    "date": "2026-12-01",
+    "url": "https://sacredheartpioneers.com/news/2026/12/1/mens-ice-hockey-mens-ice-hockey-returns-from-break-with-3-1-win-at-brown"
+   },
+   {
     "title": "Men's Ice Hockey Set for Midweek Bout At Brown",
     "source": "Sacred Heart Athletics",
     "date": "2026-11-30",
@@ -2418,12 +2424,6 @@
     "source": "Sacred Heart Athletics",
     "date": "2026-11-12",
     "url": "https://sacredheartpioneers.com/news/2026/11/12/mens-ice-hockey-continues-aha-play-at-no-18-army-this-weekend"
-   },
-   {
-    "title": "VanRooyan, Vermette Win AHA Weekly Awards",
-    "source": "Sacred Heart Athletics",
-    "date": "2026-11-10",
-    "url": "https://sacredheartpioneers.com/news/2026/11/10/mens-ice-hockey-vanrooyan-vermette-win-aha-weekly-awards"
    }
   ],
   "SLU": [
@@ -3127,6 +3127,6 @@
    }
   ]
  },
- "updated": "2026-12-02T02:02:11Z",
+ "updated": "2026-12-02T05:57:25Z",
  "version": 1
 }
