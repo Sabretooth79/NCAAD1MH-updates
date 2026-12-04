@@ -3487,8 +3487,24 @@
       "tier": "official-conference",
       "title": "Michigan State at Ohio State | Highlights | Big Ten Hockey | 12/03/2026",
       "url": "https://www.youtube.com/watch?v=DbZ_aEgcGl4"
+    },
+    {
+      "away": "MSU",
+      "date": "2026-12-03",
+      "home": "OSU",
+      "tier": "official-conference",
+      "title": "Michigan State at Ohio State | Extended Highlights | Big Ten Hockey | 12/03/2026",
+      "url": "https://www.youtube.com/watch?v=gjevFGXmHww"
+    },
+    {
+      "away": "MSU",
+      "date": "2026-12-03",
+      "home": "OSU",
+      "tier": "aggregator",
+      "title": "Ohio State vs Michigan State | NCAA College Hockey | Highlights - December 03, 2026",
+      "url": "https://www.youtube.com/watch?v=Xeovg_sBnEU"
     }
   ],
-  "updated": "2026-12-04T03:43:41Z",
+  "updated": "2026-12-04T04:39:04Z",
   "version": 1
 }
