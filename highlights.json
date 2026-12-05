@@ -3631,8 +3631,32 @@
    "tier": "aggregator",
    "title": "Cornell vs Boston University | NCAA College Hockey | Highlights - December 04, 2026",
    "url": "https://www.youtube.com/watch?v=gR2khDNtcdg"
+  },
+  {
+   "away": "ME",
+   "date": "2026-12-04",
+   "home": "UNH",
+   "tier": "official",
+   "title": "UNH Men's Hockey vs Maine Highlights 12-4-2026",
+   "url": "https://www.youtube.com/watch?v=gm5_AkcCrGA"
+  },
+  {
+   "away": "HAR",
+   "date": "2026-12-04",
+   "home": "RPI",
+   "tier": "official",
+   "title": "Men's Hockey: Harvard 3, RPI 3 (Dec. 4, 2026)",
+   "url": "https://www.youtube.com/watch?v=aw9Z7BdlVI0"
+  },
+  {
+   "away": "BU",
+   "date": "2026-12-04",
+   "home": "COR",
+   "tier": "official",
+   "title": "Highlights: Cornell Men's Hockey vs Boston University - 12/4/2026",
+   "url": "https://www.youtube.com/watch?v=boCcfA3wOc4"
   }
  ],
- "updated": "2026-12-05T03:59:37Z",
+ "updated": "2026-12-05T04:09:19Z",
  "version": 1
 }
