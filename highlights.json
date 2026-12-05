@@ -3839,8 +3839,24 @@
       "tier": "official-conference",
       "title": "NORTHEASTERN at MASSACHUSETTS | Men's Game Highlights | 12.4.2026",
       "url": "https://www.youtube.com/watch?v=QSjv_R0xDV4"
+    },
+    {
+      "away": "WISC",
+      "date": "2026-12-04",
+      "home": "MICH",
+      "tier": "official",
+      "title": "Highlights vs. Michigan || Wisconsin Men's Hockey || Dec. 04, 2026",
+      "url": "https://www.youtube.com/watch?v=owgf7N6dHIk"
+    },
+    {
+      "away": "HARV",
+      "date": "2026-12-04",
+      "home": "RPI",
+      "tier": "official-conference",
+      "title": "Harvard at RPI | NCAA Men's Ice Hockey | Highlights - December 4, 2026 | #ECACHockey",
+      "url": "https://www.youtube.com/watch?v=YUSTuWqwUb0"
     }
   ],
-  "updated": "2026-12-05T21:13:46Z",
+  "updated": "2026-12-05T23:32:12Z",
   "version": 1
 }
