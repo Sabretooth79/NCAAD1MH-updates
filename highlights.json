@@ -3671,8 +3671,24 @@
    "tier": "official-conference",
    "title": "Minnesota at Notre Dame | Highlights | Big Ten Hockey | 12/04/2026",
    "url": "https://www.youtube.com/watch?v=GFY1pWpSKxI"
+  },
+  {
+   "away": "WIS",
+   "date": "2026-12-04",
+   "home": "MICH",
+   "tier": "official-conference",
+   "title": "Wisconsin at Michigan | Highlights | Big Ten Hockey | 12/04/2026",
+   "url": "https://www.youtube.com/watch?v=qC-tswOVxJM"
+  },
+  {
+   "away": "WIS",
+   "date": "2026-12-04",
+   "home": "MICH",
+   "tier": "official-conference",
+   "title": "Wisconsin at Michigan | Extended Highlights | Big Ten Hockey | 12/04/2026",
+   "url": "https://www.youtube.com/watch?v=kI92o59J2Aw"
   }
  ],
- "updated": "2026-12-05T04:19:05Z",
+ "updated": "2026-12-05T04:35:28Z",
  "version": 1
 }
