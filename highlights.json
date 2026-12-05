@@ -3559,8 +3559,32 @@
    "tier": "aggregator",
    "title": "Ohio State vs Michigan State | What a Game | NCAA College Hockey | Highlights - December 04, 2026",
    "url": "https://www.youtube.com/watch?v=Naayhb5idlA"
+  },
+  {
+   "away": "MSU",
+   "date": "2026-12-04",
+   "home": "OSU",
+   "tier": "official-conference",
+   "title": "Michigan State at Ohio State | Highlights | Big Ten Hockey | 12/04/2026",
+   "url": "https://www.youtube.com/watch?v=otGU79uLGTc"
+  },
+  {
+   "away": "MSU",
+   "date": "2026-12-04",
+   "home": "OSU",
+   "tier": "official-conference",
+   "title": "Michigan State at Ohio State | Extended Highlights | Big Ten Hockey | 12/04/2026",
+   "url": "https://www.youtube.com/watch?v=7MFWz1FD9Ew"
+  },
+  {
+   "away": "MINN",
+   "date": "2026-12-04",
+   "home": "ND",
+   "tier": "aggregator",
+   "title": "Notre Dame vs Minnesota | NCAA College Hockey | Highlights - December 04, 2026",
+   "url": "https://www.youtube.com/watch?v=QUjtdcteYgg"
   }
  ],
- "updated": "2026-12-05T01:49:52Z",
+ "updated": "2026-12-05T02:35:26Z",
  "version": 1
 }
