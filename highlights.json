@@ -3799,8 +3799,24 @@
       "tier": "aggregator",
       "title": "Boston College vs UMass Lowell | What a Game | NCAA College Hockey Highlights | December 4, 2026",
       "url": "https://www.youtube.com/watch?v=IEmvTcBZmsM"
+    },
+    {
+      "away": "NIA",
+      "date": "2026-12-04",
+      "home": "AF",
+      "tier": "official-conference",
+      "title": "Niagara 3, Air Force 0 - Dec. 4, 2026",
+      "url": "https://www.youtube.com/watch?v=ec302ui5t9A"
+    },
+    {
+      "away": "RIT",
+      "date": "2026-12-04",
+      "home": "COLG",
+      "tier": "official-conference",
+      "title": "RIT at Colgate | NCAA Men’s Ice Hockey | Highlights - December 4, 2026 | #ECACHockey",
+      "url": "https://www.youtube.com/watch?v=tanHa9ixk1k"
     }
   ],
-  "updated": "2026-12-05T15:40:00Z",
+  "updated": "2026-12-05T16:54:05Z",
   "version": 1
 }
