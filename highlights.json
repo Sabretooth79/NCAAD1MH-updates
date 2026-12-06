@@ -4167,8 +4167,24 @@
    "tier": "official",
    "title": "Falcons close third period with 3 goals and get a split with Niagara",
    "url": "https://www.youtube.com/watch?v=o1Gty-sWPRw"
+  },
+  {
+   "away": "NIA",
+   "date": "2026-12-05",
+   "home": "AF",
+   "tier": "official-conference",
+   "title": "Air Force 3, Niagara 2 - Dec. 5, 2026",
+   "url": "https://www.youtube.com/watch?v=xkqhumfqZLc"
+  },
+  {
+   "away": "YALE",
+   "date": "2026-12-05",
+   "home": "STO",
+   "tier": "full-game-fallback",
+   "title": "Yale at Stonehill",
+   "url": "https://necfrontrow.com/game/16828"
   }
  ],
- "updated": "2026-12-06T14:37:42Z",
+ "updated": "2026-12-06T16:09:21Z",
  "version": 1
 }
