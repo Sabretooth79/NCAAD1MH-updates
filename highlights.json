@@ -4031,8 +4031,24 @@
       "tier": "official-conference",
       "title": "St. Lawrence at Quinnipiac | NCAA Men\u2019s Ice Hockey | Highlights - December 4, 2026 | #ECACHockey",
       "url": "https://www.youtube.com/watch?v=KEWn2JmRVSE"
+    },
+    {
+      "away": "BC",
+      "date": "2026-12-05",
+      "home": "UML",
+      "tier": "official",
+      "title": "Ice Hockey | UMass Lowell vs Boston College Highlights (12.5.26)",
+      "url": "https://www.youtube.com/watch?v=Jq49RliODTU"
+    },
+    {
+      "away": "NE",
+      "date": "2026-12-05",
+      "home": "MASS",
+      "tier": "official",
+      "title": "UMass IH | Broadcast Highlights vs Northeastern | 12.05.26",
+      "url": "https://www.youtube.com/watch?v=ksWSPWE9dXY"
     }
   ],
-  "updated": "2026-12-06T03:04:07Z",
+  "updated": "2026-12-06T03:09:22Z",
   "version": 1
 }
