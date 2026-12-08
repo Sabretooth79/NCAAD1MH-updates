@@ -1,13 +1,13 @@
 {
- "version": "2.84",
+ "version": "2.85",
  "files": [],
- "signature": "MEQCIDKEavUkDPYh7OGphI56fgY06XITFmemkPewN0jz+Dd0AiAR5ad4SQlmE6WYvT6AKtD6lW5xP9DQBbsYFtPtsIcFIg==",
+ "signature": "MEUCIHF3nguZZKElC2yJ1S/I24V9oQubEYF1xCsIpcRfdOaWAiEA56+f2feO/QGXIxtFJXGCtstHFEXaCTD0MyY9tyXgnTY=",
  "apk": {
-  "version": "2.84",
-  "versionCode": 185,
-  "url": "https://github.com/Sabretooth79/NCAAD1MH-updates/releases/download/v2.84/ncaamd1h.apk",
-  "sha256": "ac3487110fbbc6382fec93c484768bfb5df9e7747fa4eec6995e57c9907e6197",
-  "size": 41263700
+  "version": "2.85",
+  "versionCode": 186,
+  "url": "https://github.com/Sabretooth79/NCAAD1MH-updates/releases/download/v2.85/ncaamd1h.apk",
+  "sha256": "ed5b471c0b1a65aab5d55c381366802141ec8729ee54ac99f885eb2401384883",
+  "size": 41267796
  },
- "apk_signature": "MEYCIQCv/rx0aMTt2i0Wv1rBYJ76Fnyav/tmb+Jscpv4PgvzQQIhAPV7b0DKhUbECjEEtlJqwhCNsDP6JoGd6J0ZXxDJ29SF"
+ "apk_signature": "MEUCIQCuCrKkdJ6ssFUXsIstL5rPWAYLbwxTEANzIksE4vx7nAIgBu0XAgFGHZzA4i+B96KhuSs0DjODD0Fv7itMwCj+MPU="
 }
