@@ -4335,8 +4335,72 @@
    "tier": "aggregator",
    "title": "Michigan State vs Minnesota | NCAA College Hockey | Highlights - December 11, 2026",
    "url": "https://www.youtube.com/watch?v=2czEjg4ZojE"
+  },
+  {
+   "away": "MTU",
+   "date": "2026-12-11",
+   "home": "BEM",
+   "tier": "official-conference",
+   "title": "Michigan Tech at Bemidji State Highlights 12/11/2026",
+   "url": "https://www.youtube.com/watch?v=3sul3noE4zQ"
+  },
+  {
+   "away": "MNST",
+   "date": "2026-12-11",
+   "home": "LSS",
+   "tier": "official-conference",
+   "title": "Minnesota State at Lake Superior State Highlights 12/11/2026",
+   "url": "https://www.youtube.com/watch?v=bDEFmrdWLRc"
+  },
+  {
+   "away": "AUG",
+   "date": "2026-12-11",
+   "home": "NMI",
+   "tier": "official-conference",
+   "title": "Augustana at Northern Michigan Highlights 12/11/2026",
+   "url": "https://www.youtube.com/watch?v=RpUiVdoorlQ"
+  },
+  {
+   "away": "FSU",
+   "date": "2026-12-11",
+   "home": "BGSU",
+   "tier": "official-conference",
+   "title": "Ferris State at Bowling Green Highlights 12/11/2026",
+   "url": "https://www.youtube.com/watch?v=qUg3fgiDXeY"
+  },
+  {
+   "away": "WMU",
+   "date": "2026-12-11",
+   "home": "ASU",
+   "tier": "official-conference",
+   "title": "12-11-26 Western Michigan at Arizona State Highlights",
+   "url": "https://www.youtube.com/watch?v=mUA8SZVDa1g"
+  },
+  {
+   "away": "UMD",
+   "date": "2026-12-11",
+   "home": "UND",
+   "tier": "official-conference",
+   "title": "12-11-26 Minnesota Duluth at North Dakota Highlights",
+   "url": "https://www.youtube.com/watch?v=7dnn_qEL_xc"
+  },
+  {
+   "away": "OMA",
+   "date": "2026-12-11",
+   "home": "WIS",
+   "tier": "aggregator",
+   "title": "Wisconsin vs Omaha | NCAA College Hockey | Highlights - December 11, 2026",
+   "url": "https://www.youtube.com/watch?v=o3YuNLxRaU0"
+  },
+  {
+   "away": "DEN",
+   "date": "2026-12-11",
+   "home": "SCSU",
+   "tier": "aggregator",
+   "title": "St Cloud State vs Denver | NCAA College Hockey | Highlights - December 11, 2026",
+   "url": "https://www.youtube.com/watch?v=IfAk6k_PuJw"
   }
  ],
- "updated": "2026-12-12T03:04:29Z",
+ "updated": "2026-12-12T05:28:45Z",
  "version": 1
 }
